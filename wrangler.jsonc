@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "advithiya-website",
+  "compatibility_date": "2026-12-17",
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist"
+  }
+}
