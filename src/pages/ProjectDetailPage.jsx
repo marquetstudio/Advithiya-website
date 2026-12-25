@@ -126,7 +126,7 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
 
   if (!project) return null;
 
-  if (project.isEmptyPage || project.id === 'rr-nagar') {
+  if (project.isEmptyPage) {
     return (
       <div className="project-detail-page animate-fade-in" style={{ paddingTop: '4.5rem' }}>
         <section

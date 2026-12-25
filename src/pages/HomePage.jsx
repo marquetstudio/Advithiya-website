@@ -265,7 +265,7 @@ export const HomePage = ({
 
               <div style={{ padding: '2rem' }}>
                 <div style={{ fontSize: '0.85rem', color: 'var(--color-deep-terracotta)', fontWeight: 500, letterSpacing: '0.05em', marginBottom: '0.35rem' }}>
-                  {shreyas.location} | Residential | Launching Soon
+                  {shreyas.location} | Residential | {shreyas.status}
                 </div>
                 <h3 style={{ fontSize: '1.75rem', marginBottom: '0.5rem', color: 'var(--color-charcoal)' }}>
                   {shreyas.name}

@@ -17,6 +17,7 @@ import ProjectDetailPage from './pages/ProjectDetailPage';
 import StandardsPage from './pages/StandardsPage';
 import InsightsPage from './pages/InsightsPage';
 import PartnerPage from './pages/PartnerPage';
+import CareersPage from './pages/CareersPage';
 import ContactPage from './pages/ContactPage';
 
 export function AppContent() {
@@ -92,6 +93,8 @@ export function AppContent() {
         );
       case 'partner':
         return <PartnerPage />;
+      case 'careers':
+        return <CareersPage setActivePage={handlePageChange} />;
       case 'contact':
         return <ContactPage setActivePage={handlePageChange} />;
       default:

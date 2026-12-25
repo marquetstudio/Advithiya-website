@@ -42,7 +42,7 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
         statusFilter === 'All' ||
         (statusFilter === 'Ongoing' && p.status === 'Ongoing') ||
         (statusFilter === 'Upcoming' && isUpcoming) ||
-        (statusFilter === 'Delivered' && p.status === 'Delivered');
+        (statusFilter === 'Completed' && p.status === 'Completed');
       if (!matchesStatus || p.type !== 'Residential') return false;
       if (subType === 'All') return true;
       if (subType === 'Apartments') return p.residentialType === 'Apartments' || (!p.residentialType && p.type === 'Residential');
@@ -60,7 +60,7 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
       statusFilter === 'All' ||
       (statusFilter === 'Ongoing' && p.status === 'Ongoing') ||
       (statusFilter === 'Upcoming' && isUpcoming) ||
-      (statusFilter === 'Delivered' && p.status === 'Delivered');
+      (statusFilter === 'Completed' && p.status === 'Completed');
 
     const matchesType =
       typeFilter === 'All' ||
@@ -144,9 +144,9 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
             Explore our developments
           </div>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1.5rem' }}>
-            {/* Status Tabs: All | Ongoing | Upcoming | Delivered */}
+            {/* Status Tabs: All | Ongoing | Upcoming | Completed */}
             <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-              {['All', 'Ongoing', 'Upcoming', 'Delivered'].map((status) => (
+              {['All', 'Ongoing', 'Upcoming', 'Completed'].map((status) => (
                 <button
                   key={status}
                   onClick={() => setStatusFilter(status)}
@@ -464,11 +464,7 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
 
                       <div style={{ padding: '2.25rem' }}>
                         <div style={{ fontSize: '0.85rem', color: 'var(--color-deep-terracotta)', fontWeight: 500, letterSpacing: '0.05em', marginBottom: '0.4rem' }}>
-                          {project.id === 'shreyas'
-                            ? `${project.location} | Residential · ${project.residentialType || 'Apartments'} | Launching Soon`
-                            : project.id === 'rr-nagar'
-                              ? `${project.location} | Residential · ${project.residentialType || 'Apartments'} | Launching Soon`
-                              : `${project.location} | ${project.residentialType ? `Residential · ${project.residentialType}` : project.type} | ${project.status}`}
+                          {`${project.location} | ${project.residentialType ? `Residential · ${project.residentialType}` : project.type} | ${project.isEmptyPage ? 'Launching Soon' : project.status}`}
                         </div>
 
                         <h2 style={{ fontSize: '1.85rem', marginBottom: '0.4rem', color: 'var(--color-charcoal)' }}>
@@ -480,11 +476,7 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
                         </div>
 
                         <p style={{ fontSize: '0.95rem', color: 'var(--color-graphite)', marginBottom: '1.75rem', lineHeight: 1.65 }}>
-                          {project.id === 'shreyas'
-                            ? '16 homes across four levels, with 2 and 3 BHK residences designed around privacy, comfort and everyday functionality.'
-                            : project.id === 'rr-nagar'
-                              ? (project.description || 'Upcoming boutique residential development in RR Nagar, Bangalore. Details launching soon.')
-                              : 'A collection of 3 BHK homes across two towers, created for just 8 Families.'}
+                          {project.cardSummary || project.description}
                         </p>
 
                         <div
@@ -498,11 +490,7 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
                             fontWeight: 500
                           }}
                         >
-                          {project.id === 'shreyas'
-                            ? '16 Homes | 4 Floors | 2 & 3 BHK'
-                            : project.id === 'rr-nagar'
-                              ? (project.specsTag || 'Boutique Residences | Launching Soon')
-                              : '2 Towers | 4 Strories | 8 Families | 2 Parking Spaces per Apartment'}
+                          {project.cardSpecs || project.specsTag}
                         </div>
                       </div>
                     </div>

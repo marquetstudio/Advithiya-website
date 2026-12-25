@@ -439,7 +439,7 @@ button:active,
   border: 1px solid var(--color-charcoal);
 }
 
-.status-badge.delivered {
+.status-badge.completed {
   background-color: var(--color-graphite);
   color: var(--color-white);
   border: 1px solid var(--color-graphite);
@@ -447,7 +447,7 @@ button:active,
 
 .dark-section .status-badge.ongoing,
 .dark-section .status-badge.upcoming,
-.dark-section .status-badge.delivered {
+.dark-section .status-badge.completed {
   background-color: rgba(255, 255, 255, 0.15);
   color: var(--color-white);
   border-color: rgba(255, 255, 255, 0.25);

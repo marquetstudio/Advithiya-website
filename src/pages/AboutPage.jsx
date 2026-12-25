@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useCMS } from '../context/CMSContext';
-import { ArrowRight, ShieldCheck, Heart, Sparkles, Compass, CheckCircle2, Eye, Award, X } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Heart, Sparkles, Compass, CheckCircle2, Eye, Award, Mail, X } from 'lucide-react';
 import { assetPath } from '../utils/assetPath';
 
 const editorialLeadershipData = [
@@ -16,7 +16,7 @@ const editorialLeadershipData = [
 ];
 
 export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
-  const { leadership } = useCMS();
+  const { leadership, company } = useCMS();
   const [selectedMember, setSelectedMember] = useState(null);
   const profileTriggerRef = useRef(null);
   const teamMembers = [
@@ -401,7 +401,35 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
           </div>
         </section>
 
-        {/* 06. CLOSING */}
+        {/* 06. WORK WITH US */}
+        <section className="section-padding" style={{ backgroundColor: 'var(--color-white)', borderTop: '1px solid rgba(32, 33, 34, 0.08)' }}>
+          <div className="container" style={{ maxWidth: '840px', textAlign: 'center' }}>
+            <span className="section-tag">Work With Us</span>
+            <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3.25rem)', color: 'var(--color-charcoal)', marginBottom: '1rem' }}>
+              Interested in working with us?
+            </h2>
+            <p style={{ fontSize: '1.0625rem', color: 'var(--color-graphite)', lineHeight: 1.75, marginBottom: '2.5rem' }}>
+              Explore our careers page, or drop us an email at{' '}
+              <a href={`mailto:${company.email}?subject=Careers%20at%20Advithiya`} style={{ color: 'var(--color-deep-terracotta)', fontWeight: 500 }}>
+                {company.email}
+              </a>
+              .
+            </p>
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', justifyContent: 'center' }}>
+              <button className="btn btn-orange" onClick={() => setActivePage('careers')}>
+                <span>Explore Careers</span>
+                <ArrowRight size={16} />
+              </button>
+              <a className="btn btn-outline-dark" href={`mailto:${company.email}?subject=Careers%20at%20Advithiya`}>
+                <Mail size={16} />
+                <span>Email Us</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* 07. CLOSING */}
         <section style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)', padding: '5rem 0' }}>
           <div className="container" style={{ maxWidth: '900px', textAlign: 'center' }}>
             <span className="section-tag">Explore Advithiya</span>

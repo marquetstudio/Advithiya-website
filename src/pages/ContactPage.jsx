@@ -166,9 +166,10 @@ export const ContactPage = ({ setActivePage }) => {
                         className="form-select"
                         style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', backgroundColor: 'var(--color-white)', borderColor: 'rgba(32, 33, 34, 0.15)' }}
                       >
-                        <option value="Advithiya Shreyas">Advithiya Shreyas (Upcoming)</option>
-                        <option value="Advithiya Urban Chalet">Advithiya Urban Chalet (Ongoing)</option>
+                        <option value="Advithiya Shreyas">Advithiya Shreyas (Ongoing)</option>
+                        <option value="Advithiya Urban Chalet">Advithiya Urban Chalet (Completed)</option>
                         <option value="Advithiya RR Nagar">Advithiya RR Nagar (Launching Soon)</option>
+                        <option value="Advithiya Malur">Advithiya Malur (Launching Soon)</option>
                         <option value="All / General">General</option>
                       </select>
                     </div>

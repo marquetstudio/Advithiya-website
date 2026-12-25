@@ -61,6 +61,7 @@ export const Footer = ({ setActivePage, onOpenCharterModal }) => {
                 { id: 'standards', label: 'Advithiya Promise' },
                 { id: 'insights', label: 'Insights' },
                 { id: 'partner', label: 'Partner With Us' },
+                { id: 'careers', label: 'Careers' },
                 { id: 'contact', label: 'Contact' }
               ].map((item) => (
                 <li key={item.id}>
