@@ -10,7 +10,7 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
     phone: '',
     email: '',
     enquiryType: 'Schedule Site Visit',
-    project: defaultProject || 'Advithiya Codename Prosperity',
+    project: defaultProject || 'Advithiya Shreyas',
     message: ''
   });
   const [submitted, setSubmitted] = useState(false);
@@ -33,18 +33,18 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
   return (
     <div className="modal-overlay" onClick={onClose}>
       <div
-        className="glass-card on-dark"
+        className="glass-card"
         onClick={(e) => e.stopPropagation()}
         style={{
           width: '100%',
           maxWidth: '560px',
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
+          backgroundColor: 'var(--color-white)',
+          color: 'var(--color-charcoal)',
           padding: '2.5rem',
           position: 'relative',
           borderRadius: '12px',
           boxShadow: '0 25px 50px rgba(0, 0, 0, 0.4)',
-          border: '1px solid rgba(255, 255, 255, 0.15)'
+          border: '1px solid rgba(32, 33, 34, 0.1)'
         }}
       >
         <button
@@ -53,9 +53,9 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
             position: 'absolute',
             top: '1.25rem',
             right: '1.25rem',
-            background: 'rgba(255, 255, 255, 0.1)',
+            background: 'var(--color-white)',
             border: 'none',
-            color: 'var(--color-white)',
+            color: 'var(--color-charcoal)',
             borderRadius: '50%',
             width: '36px',
             height: '36px',
@@ -71,8 +71,8 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
         {submitted ? (
           <div style={{ textAlign: 'center', padding: '2rem 1rem' }}>
             <CheckCircle2 size={54} style={{ color: 'var(--color-terracotta)', margin: '0 auto 1.25rem auto' }} />
-            <h3 style={{ color: 'var(--color-white)', marginBottom: '0.75rem' }}>Thank you for reaching out</h3>
-            <p style={{ color: 'rgba(255, 255, 255, 0.8)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
+            <h3 style={{ color: 'var(--color-charcoal)', marginBottom: '0.75rem' }}>Thank you for reaching out</h3>
+            <p style={{ color: 'var(--color-graphite)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
               Your inquiry has been routed directly to our project team at <strong>{company.email}</strong>. A representative will contact you within 2 business hours.
             </p>
             <button className="btn btn-orange" onClick={handleReset}>
@@ -83,13 +83,13 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
           <div>
             <div style={{ marginBottom: '1.75rem' }}>
               <span className="section-tag">Direct Inquiry</span>
-              <h3 style={{ color: 'var(--color-white)', marginTop: '0.5rem' }}>Speak to our team</h3>
-              <p style={{ color: 'rgba(255, 255, 255, 0.7)', fontSize: '0.875rem' }}>
+              <h3 style={{ color: 'var(--color-charcoal)', marginTop: '0.5rem' }}>Speak to our team</h3>
+              <p style={{ color: 'var(--color-graphite)', fontSize: '0.875rem' }}>
                 No hard selling. We share transparent facts, layout plans, and pricing on request.
               </p>
             </div>
 
-            <form onSubmit={handleSubmit} className="dark-section" style={{ background: 'none' }}>
+            <form onSubmit={handleSubmit} style={{ background: 'none' }}>
               <div className="form-group">
                 <label className="form-label">Full Name *</label>
                 <input
@@ -134,7 +134,7 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
                     className="form-select"
                     value={formData.enquiryType}
                     onChange={(e) => setFormData({ ...formData, enquiryType: e.target.value })}
-                    style={{ backgroundColor: 'var(--color-graphite)', color: 'var(--color-white)' }}
+                    style={{ backgroundColor: 'var(--color-white)', color: 'var(--color-charcoal)' }}
                   >
                     <option>Schedule Site Visit</option>
                     <option>Request Pricing & Cost Sheet</option>
@@ -148,7 +148,7 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
                     className="form-select"
                     value={formData.project}
                     onChange={(e) => setFormData({ ...formData, project: e.target.value })}
-                    style={{ backgroundColor: 'var(--color-graphite)', color: 'var(--color-white)' }}
+                    style={{ backgroundColor: 'var(--color-white)', color: 'var(--color-charcoal)' }}
                   >
                     {projects.map((p) => (
                       <option key={p.id} value={p.name}>{p.name}</option>
@@ -174,7 +174,7 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
                 <Send size={16} />
               </button>
 
-              <p style={{ fontSize: '0.75rem', color: 'rgba(255, 255, 255, 0.5)', textAlign: 'center', marginTop: '1rem' }}>
+              <p style={{ fontSize: '0.75rem', color: 'var(--color-graphite)', textAlign: 'center', marginTop: '1rem' }}>
                 All details routed directly to {company.email}. No spam guaranteed.
               </p>
             </form>

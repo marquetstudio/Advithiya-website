@@ -18,7 +18,7 @@ export const initialData = {
   projects: [
     {
       id: "shreyas",
-      name: "Advithiya Codename Prosperity",
+      name: "Advithiya Shreyas",
       tagline: "16 homes. One considered community.",
       subheadline: "Boutique communities. Everyday intelligence.",
       status: "Upcoming",
@@ -75,7 +75,7 @@ export const initialData = {
         {
           category: "Facilities & amenities",
           items: [
-            { q: "What facilities are provided at Prosperity?", a: "Advithiya Codename Prosperity provides covered parking, elevator access, low-density living with only 16 homes across 4 levels, and landscaped building frontage." },
+            { q: "What facilities are provided at Shreyas?", a: "Advithiya Shreyas provides covered parking, elevator access, low-density living with only 16 homes across 4 levels, and landscaped building frontage." },
             { q: "How is privacy maintained in the community?", a: "Considered Privacy: Designed around acoustic separation, low resident density, and peaceful everyday living." },
             { q: "How are natural light and ventilation incorporated?", a: "Everyday Intelligence: Thoughtful space planning, natural daylight channeling, and cross-ventilation are designed into every residence." },
             { q: "What is the quality handover and construction assurance process?", a: "Quality Handover: Rigorous multi-stage construction checkpoints and transparent documentation from ground up." },
@@ -85,7 +85,7 @@ export const initialData = {
         {
           category: "Materials & specifications",
           items: [
-            { q: "What type of structure is used at Prosperity?", a: "RCC framed structure built to verified seismic standards and quality review checkpoints." },
+            { q: "What type of structure is used at Shreyas?", a: "RCC framed structure built to verified seismic standards and quality review checkpoints." },
             { q: "What flooring and finishes are provided?", a: "Carefully curated premium materials with attention to long-term durability and aesthetic refinement." },
             { q: "What type of doors and windows are specified?", a: "Acoustically insulated window sections and precision timber door joinery." },
             { q: "What are the sanitary and plumbing specifications?", a: "Water-efficient branded fixtures and dual-plumbing infrastructure." }

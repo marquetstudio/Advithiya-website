@@ -37,19 +37,19 @@ export const PartnerPage = () => {
   return (
     <div className="partner-page animate-fade-in" style={{ paddingTop: '5rem' }}>
       {/* 01. HERO */}
-      <section className="on-dark"
+      <section
         style={{
           position: 'relative',
           paddingTop: '6rem',
           paddingBottom: '6rem',
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
+          backgroundColor: 'var(--color-sand)',
+          color: 'var(--color-charcoal)',
           overflow: 'hidden'
         }}
       >
         <motion.div
           initial={{ scale: 1.15, opacity: 0 }}
-          animate={{ scale: 1, opacity: 0.28 }}
+          animate={{ scale: 1, opacity: 0.2 }}
           transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
           style={{
             position: 'absolute',
@@ -60,19 +60,18 @@ export const PartnerPage = () => {
             backgroundImage: `url(${assetPath('images/transparency.webp')})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
-            filter: 'brightness(0.7)',
-            zIndex: 0
+                        zIndex: 0
           }}
         />
 
         <span className="image-disclaimer-badge">For illustrative purposes only</span>
 
         <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
-          <span className="section-tag section-tag-glass">Partner With Advithiya</span>
-          <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
+          <span className="section-tag">Partner With Advithiya</span>
+          <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
             Let's build what's next, together.
           </h1>
-          <p style={{ fontSize: '1.2rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 400, lineHeight: 1.6 }}>
+          <p style={{ fontSize: '1.2rem', color: 'var(--color-charcoal)', fontWeight: 400, lineHeight: 1.6 }}>
             Whether you bring a development opportunity, market expertise or capabilities that strengthen our projects, we welcome the opportunity to explore a partnership.
           </p>
         </div>

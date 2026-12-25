@@ -230,7 +230,7 @@ export const HomePage = ({
             viewport={{ once: true, margin: "-60px" }}
             variants={containerVariants}
           >
-            {/* Project 1: Advithiya Codename Prosperity */}
+            {/* Project 1: Advithiya Shreyas */}
             <motion.div
               variants={itemVariants}
               style={{
@@ -383,8 +383,8 @@ export const HomePage = ({
         </div>
       </section>
 
-      {/* 04. WHAT DEFINES US (CHARCOAL SECTION) */}
-      <section className="section-padding on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', position: 'relative' }}>
+      {/* 04. WHAT DEFINES US (SAND SECTION) */}
+      <section className="section-padding" style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)', position: 'relative' }}>
         <div className="container">
           <div style={{ maxWidth: '840px', margin: '0 auto 4rem auto', textAlign: 'center' }}>
             <div
@@ -393,7 +393,7 @@ export const HomePage = ({
                 alignItems: 'center',
                 justifyContent: 'center',
                 gap: '0.6rem',
-                color: 'var(--color-sand)',
+                color: 'var(--color-deep-terracotta)',
                 fontSize: '0.8125rem',
                 fontWeight: 600,
                 letterSpacing: '0.14em',
@@ -405,10 +405,10 @@ export const HomePage = ({
               <span>WHAT DEFINES US</span>
             </div>
 
-            <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3.25rem)', color: 'var(--color-white)', marginBottom: '1.25rem', lineHeight: 1.2, fontWeight: 600 }}>
+            <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3.25rem)', color: 'var(--color-charcoal)', marginBottom: '1.25rem', lineHeight: 1.2, fontWeight: 600 }}>
               Thoughtful functionality. Responsible development. Transparent relationships.
             </h2>
-            <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.0625rem', lineHeight: 1.75, maxWidth: '800px', margin: '0 auto' }}>
+            <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem', lineHeight: 1.75, maxWidth: '800px', margin: '0 auto' }}>
               We bring together experienced leadership and a considered approach to development, with standards that guide how we design, build and engage with our customers.
             </p>
           </div>
@@ -569,7 +569,7 @@ export const HomePage = ({
                 e.currentTarget.style.color = 'var(--color-white)';
               }}
             >
-              <span>Explore Our Standards</span>
+              <span>Explore the Advithiya Promise</span>
               <ArrowRight size={16} style={{ color: 'currentColor' }} />
             </button>
           </div>
@@ -686,13 +686,13 @@ export const HomePage = ({
       </section>
 
       {/* 07. CLOSING CTA */}
-      <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '5rem 0' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)', padding: '5rem 0' }}>
         <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
           <span className="section-tag">Get in Touch</span>
-          <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
+          <h2 style={{ color: 'var(--color-terracotta)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
             Tell us what you're looking for.
           </h2>
-          <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.0625rem', lineHeight: 1.7, marginBottom: '2.5rem' }}>
+          <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem', lineHeight: 1.7, marginBottom: '2.5rem' }}>
             Whether you're exploring a home, evaluating a project or simply looking for more information, we'll connect you with the right Advithiya team.
           </p>
 
@@ -708,7 +708,7 @@ export const HomePage = ({
               <ArrowRight size={18} />
             </button>
 
-            <button className="btn btn-outline-light" onClick={onOpenSpeakModal}>
+            <button className="btn btn-outline-dark" onClick={onOpenSpeakModal}>
               <MessageSquare size={16} />
               <span>Speak to Our Team</span>
             </button>

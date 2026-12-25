@@ -118,14 +118,14 @@ export function AppContent() {
         <Toaster
           position="bottom-right"
           richColors
-          theme="dark"
+          theme="light"
           toastOptions={{
             style: {
               fontFamily: 'var(--font-body)',
               borderRadius: '8px',
               border: '1px solid rgba(187, 53, 25, 0.3)',
-              backgroundColor: 'var(--color-charcoal)',
-              color: 'var(--color-white)'
+              backgroundColor: 'var(--color-white)',
+              color: 'var(--color-charcoal)'
             }
           }}
         />

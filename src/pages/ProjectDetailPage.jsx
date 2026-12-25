@@ -54,14 +54,14 @@ const FaqSection = ({ category, items }) => {
         style={{
           display: 'flex', justifyContent: 'space-between', alignItems: 'center',
           padding: '1.25rem 1.5rem', cursor: 'pointer', userSelect: 'none',
-          backgroundColor: isOpen ? 'var(--color-charcoal)' : 'var(--color-white)',
+          backgroundColor: isOpen ? 'var(--color-light-sand)' : 'var(--color-white)',
           transition: 'background-color 0.25s ease'
         }}
       >
-        <h3 style={{ margin: 0, fontSize: '1.2rem', fontWeight: 600, color: isOpen ? 'var(--color-white)' : 'var(--color-charcoal)', fontFamily: 'var(--font-heading)' }}>
+        <h3 style={{ margin: 0, fontSize: '1.2rem', fontWeight: 600, color: 'var(--color-charcoal)', fontFamily: 'var(--font-heading)' }}>
           {category}
         </h3>
-        <span style={{ fontSize: '1.5rem', color: isOpen ? 'var(--color-sand)' : 'var(--color-deep-terracotta)', lineHeight: 1, width: '24px', textAlign: 'center' }}>
+        <span style={{ fontSize: '1.5rem', color: 'var(--color-deep-terracotta)', lineHeight: 1, width: '24px', textAlign: 'center' }}>
           {isOpen ? '−' : '+'}
         </span>
       </div>
@@ -129,14 +129,14 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
   if (project.isEmptyPage || project.id === 'rr-nagar') {
     return (
       <div className="project-detail-page animate-fade-in" style={{ paddingTop: '4.5rem' }}>
-        <section className="on-dark"
+        <section
           style={{
             position: 'relative',
             minHeight: 'calc(100vh - 4.5rem)',
             display: 'flex',
             alignItems: 'flex-end',
-            backgroundColor: 'var(--color-charcoal)',
-            color: 'var(--color-white)',
+            backgroundColor: 'var(--color-sand)',
+            color: 'var(--color-charcoal)',
             paddingBottom: '5rem',
             overflow: 'hidden'
           }}
@@ -165,7 +165,7 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
               left: 0,
               right: 0,
               bottom: 0,
-              background: 'linear-gradient(180deg, rgba(32, 33, 34, 0.4) 0%, rgba(32, 33, 34, 0.85) 75%, rgba(32, 33, 34, 0.98) 100%)',
+              background: 'linear-gradient(180deg, rgba(241, 232, 220, 0) 25%, rgba(241, 232, 220, 0.88) 62%, var(--color-sand) 88%)',
               zIndex: 1
             }}
           />
@@ -174,9 +174,9 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
             <button
               onClick={onBack}
               style={{
-                background: 'rgba(255, 255, 255, 0.12)',
+                background: 'var(--color-white)',
                 border: 'none',
-                color: 'var(--color-white)',
+                color: 'var(--color-charcoal)',
                 padding: '0.5rem 1rem',
                 borderRadius: '4px',
                 fontFamily: 'var(--font-body)',
@@ -199,11 +199,11 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
               >
                 {project.status}
               </span>
-              <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '0.5rem' }}>
+              <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '0.5rem' }}>
                 {project.name}
               </h1>
               {project.location && (
-                <div style={{ fontSize: '1.2rem', color: 'var(--color-sand)', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                <div style={{ fontSize: '1.2rem', color: 'var(--color-graphite)', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <MapPin size={18} />
                   <span>{project.location}</span>
                 </div>
@@ -245,14 +245,14 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
   return (
     <div className="project-detail-page animate-fade-in" style={{ paddingTop: '4.5rem' }}>
       {/* 1. PROJECT HERO WITH CINEMATIC ZOOM EFFECT */}
-      <section className="on-dark"
+      <section
         style={{
           position: 'relative',
           minHeight: '75vh',
           display: 'flex',
           alignItems: 'flex-end',
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
+          backgroundColor: 'var(--color-sand)',
+          color: 'var(--color-charcoal)',
           paddingBottom: '4rem',
           overflow: 'hidden'
         }}
@@ -281,7 +281,7 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
             left: 0,
             right: 0,
             bottom: 0,
-            background: 'linear-gradient(180deg, rgba(32, 33, 34, 0.4) 0%, rgba(32, 33, 34, 0.85) 75%, rgba(32, 33, 34, 0.98) 100%)',
+            background: 'linear-gradient(180deg, rgba(241, 232, 220, 0) 25%, rgba(241, 232, 220, 0.88) 62%, var(--color-sand) 88%)',
             zIndex: 1
           }}
         />
@@ -290,9 +290,9 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
           <button
             onClick={onBack}
             style={{
-              background: 'rgba(255, 255, 255, 0.12)',
+              background: 'var(--color-white)',
               border: 'none',
-              color: 'var(--color-white)',
+              color: 'var(--color-charcoal)',
               padding: '0.5rem 1rem',
               borderRadius: '4px',
               fontFamily: 'var(--font-body)',
@@ -312,10 +312,10 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
             <span className={`status-badge ${project.statusBadgeStyle}`} style={{ marginBottom: '0.75rem' }}>
               {project.status}
             </span>
-            <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '0.5rem' }}>
+            <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '0.5rem' }}>
               {project.name}
             </h1>
-            <div style={{ fontSize: '1.2rem', color: 'var(--color-sand)', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <div style={{ fontSize: '1.2rem', color: 'var(--color-graphite)', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
               <MapPin size={18} />
               <span>{project.location}</span>
             </div>
@@ -324,15 +324,15 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
       </section>
 
       {/* 2. STICKY QUICK FACTS BAR */}
-      <section className="on-dark"
+      <section
         style={{
           position: 'sticky',
-          top: '64px',
+          top: '91px',
           zIndex: 800,
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
-          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
-          boxShadow: '0 10px 30px rgba(0,0,0,0.2)',
+          backgroundColor: 'var(--color-white)',
+          color: 'var(--color-charcoal)',
+          borderBottom: '1px solid rgba(32, 33, 34, 0.1)',
+          boxShadow: '0 10px 24px rgba(32, 33, 34, 0.06)',
           padding: '1rem 0'
         }}
       >
@@ -340,21 +340,21 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
           <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', fontSize: '0.85rem' }}>
             {project.id !== 'urban-chalet' && (
               <div>
-                <span style={{ color: 'rgba(255, 255, 255, 0.6)', display: 'block', fontSize: '0.75rem' }}>RERA REGISTRATION</span>
-                <strong style={{ color: 'var(--color-white)' }}>{project.reraNo}</strong>
+                <span style={{ color: 'var(--color-graphite)', display: 'block', fontSize: '0.75rem' }}>RERA REGISTRATION</span>
+                <strong style={{ color: 'var(--color-charcoal)' }}>{project.reraNo}</strong>
               </div>
             )}
             <div>
-              <span style={{ color: 'rgba(255, 255, 255, 0.6)', display: 'block', fontSize: '0.75rem' }}>LAND EXTENT</span>
-              <strong style={{ color: 'var(--color-white)' }}>{project.landExtent}</strong>
+              <span style={{ color: 'var(--color-graphite)', display: 'block', fontSize: '0.75rem' }}>LAND EXTENT</span>
+              <strong style={{ color: 'var(--color-charcoal)' }}>{project.landExtent}</strong>
             </div>
             <div>
-              <span style={{ color: 'rgba(255, 255, 255, 0.6)', display: 'block', fontSize: '0.75rem' }}>UNITS / FLOORS</span>
-              <strong style={{ color: 'var(--color-white)' }}>{project.units}</strong>
+              <span style={{ color: 'var(--color-graphite)', display: 'block', fontSize: '0.75rem' }}>UNITS / FLOORS</span>
+              <strong style={{ color: 'var(--color-charcoal)' }}>{project.units}</strong>
             </div>
             <div>
-              <span style={{ color: 'rgba(255, 255, 255, 0.6)', display: 'block', fontSize: '0.75rem' }}>TYPOLOGY</span>
-              <strong style={{ color: 'var(--color-white)' }}>{project.typology}</strong>
+              <span style={{ color: 'var(--color-graphite)', display: 'block', fontSize: '0.75rem' }}>TYPOLOGY</span>
+              <strong style={{ color: 'var(--color-charcoal)' }}>{project.typology}</strong>
             </div>
           </div>
 
@@ -710,8 +710,8 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
 
           <div
             style={{
-              backgroundColor: 'var(--color-charcoal)',
-              color: 'var(--color-white)',
+              backgroundColor: 'var(--color-sand)',
+              color: 'var(--color-charcoal)',
               borderRadius: '8px',
               padding: '2.5rem',
               display: 'grid',
@@ -721,16 +721,16 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
             }}
           >
             <div>
-              <h3 style={{ color: 'var(--color-white)', marginBottom: '1rem' }}>{project.location}</h3>
+              <h3 style={{ color: 'var(--color-charcoal)', marginBottom: '1rem' }}>{project.location}</h3>
               {project.fullAddress && (
-                <p style={{ color: 'rgba(255, 255, 255, 0.9)', fontSize: '0.9rem', marginBottom: '0.75rem' }}>
+                <p style={{ color: 'var(--color-graphite)', fontSize: '0.9rem', marginBottom: '0.75rem' }}>
                   {project.fullAddress}
                 </p>
               )}
-              <p style={{ color: 'rgba(255, 255, 255, 0.75)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
+              <p style={{ color: 'var(--color-graphite)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
                 {project.neighborhoodDescription}
               </p>
-              <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.65rem', fontSize: '0.9rem', color: 'var(--color-sand)' }}>
+              <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.65rem', fontSize: '0.9rem', color: 'var(--color-graphite)' }}>
                 {project.neighborhoodHighlights?.map((highlight) => (
                   <li key={highlight}>✓ {highlight}</li>
                 ))}
@@ -740,9 +740,9 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
             <div
               style={{
                 height: '240px',
-                backgroundColor: 'rgba(255,255,255,0.06)',
+                backgroundColor: 'var(--color-white)',
                 borderRadius: '8px',
-                border: '1px solid rgba(255,255,255,0.15)',
+                border: '1px solid rgba(32, 33, 34, 0.1)',
                 overflow: 'hidden',
                 position: 'relative',
                 display: 'flex',
@@ -785,15 +785,15 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
                         zIndex: 1
                       }}
                     >
-                      View on Google Maps ?
+                      View on Google Maps ↗
                     </a>
                   )}
                 </>
               ) : (
                 <>
-                  <MapPin size={36} style={{ color: 'var(--color-sand)' }} />
+                  <MapPin size={36} style={{ color: 'var(--color-graphite)' }} />
                   <div style={{ fontWeight: 500 }}>Location details available on request</div>
-                  <p style={{ fontSize: '0.8rem', color: 'rgba(255,255,255,0.6)', margin: 0 }}>
+                  <p style={{ fontSize: '0.8rem', color: 'var(--color-graphite)', margin: 0 }}>
                     Contact our team for the exact site location and visit details.
                   </p>
                 </>
@@ -804,21 +804,21 @@ export const ProjectDetailPage = ({ project, onBack, onOpenSpeakModal }) => {
       </section>
 
       {/* 8. ENQUIRY FORM */}
-      <section className="section-padding dark-section">
+      <section className="section-padding section-sand">
         <div className="container" style={{ maxWidth: '640px' }}>
           <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
             <span className="section-tag">Direct Inquiry</span>
-            <h2 style={{ color: 'var(--color-white)' }}>Enquire about {project.name}</h2>
-            <p style={{ color: 'rgba(255,255,255,0.7)' }}>
+            <h2 style={{ color: 'var(--color-charcoal)' }}>Enquire about {project.name}</h2>
+            <p style={{ color: 'var(--color-graphite)' }}>
               All details routed directly to {company.email}. No spam.
             </p>
           </div>
 
           {formSubmitted ? (
-            <div style={{ textAlign: 'center', padding: '2.5rem', backgroundColor: 'rgba(255,255,255,0.05)', borderRadius: '8px' }}>
+            <div style={{ textAlign: 'center', padding: '2.5rem', backgroundColor: 'var(--color-white)', borderRadius: '8px' }}>
               <CheckCircle2 size={48} style={{ color: 'var(--color-terracotta)', margin: '0 auto 1rem auto' }} />
-              <h3 style={{ color: 'var(--color-white)' }}>Inquiry received</h3>
-              <p style={{ color: 'rgba(255,255,255,0.8)' }}>
+              <h3 style={{ color: 'var(--color-charcoal)' }}>Inquiry received</h3>
+              <p style={{ color: 'var(--color-graphite)' }}>
                 Thank you for your interest in {project.name}. Our project team will reach out to you shortly.
               </p>
             </div>

@@ -99,19 +99,19 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
   return (
     <div className="projects-page animate-fade-in" style={{ paddingTop: '5rem' }}>
       {/* 01. HERO */}
-      <section className="on-dark"
+      <section
         style={{
           position: 'relative',
           paddingTop: '6rem',
           paddingBottom: '6rem',
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
+          backgroundColor: 'var(--color-sand)',
+          color: 'var(--color-charcoal)',
           overflow: 'hidden'
         }}
       >
         <motion.div
           initial={{ scale: 1.15, opacity: 0 }}
-          animate={{ scale: 1, opacity: 0.34 }}
+          animate={{ scale: 1, opacity: 0.2 }}
           transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
           style={{
             position: 'absolute',
@@ -122,17 +122,16 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
             backgroundImage: `url(${assetPath('images/hero_architecture.webp')})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
-            filter: 'brightness(0.7)',
-            zIndex: 0
+                        zIndex: 0
           }}
         />
 
         <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
-          <span className="section-tag section-tag-glass">Our Projects</span>
-          <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
+          <span className="section-tag">Our Projects</span>
+          <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
             Creating spaces for the way people live.
           </h1>
-          <p style={{ fontSize: '1.2rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 400, lineHeight: 1.6 }}>
+          <p style={{ fontSize: '1.2rem', color: 'var(--color-charcoal)', fontWeight: 400, lineHeight: 1.6 }}>
             Explore Advithiya's residential and commercial developments, each shaped by its location, purpose and approach to everyday living.
           </p>
         </div>
@@ -155,8 +154,8 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
                     padding: '0.6rem 1.35rem',
                     borderRadius: '4px',
                     border: '1px solid',
-                    borderColor: statusFilter === status ? 'var(--color-charcoal)' : 'rgba(32, 33, 34, 0.15)',
-                    backgroundColor: statusFilter === status ? 'var(--color-charcoal)' : 'var(--color-white)',
+                    borderColor: statusFilter === status ? 'var(--color-deep-terracotta)' : 'rgba(32, 33, 34, 0.15)',
+                    backgroundColor: statusFilter === status ? 'var(--color-deep-terracotta)' : 'var(--color-white)',
                     color: statusFilter === status ? 'var(--color-white)' : 'var(--color-charcoal)',
                     fontFamily: 'var(--font-body)',
                     fontSize: '0.875rem',
@@ -547,13 +546,13 @@ export const ProjectsPage = ({ setActivePage, onSelectProject }) => {
       </section>
 
       {/* 05. CLOSING CTA */}
-      <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '5rem 0' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)', padding: '5rem 0' }}>
         <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
           <span className="section-tag">Direct Guidance</span>
-          <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
+          <h2 style={{ color: 'var(--color-terracotta)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
             Looking for something specific?
           </h2>
-          <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.0625rem', marginBottom: '2.5rem' }}>
+          <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem', marginBottom: '2.5rem' }}>
             Tell us what you're looking for and our team can help you find the right project.
           </p>
 

@@ -38,7 +38,7 @@ export const CostCalculatorModal = ({ isOpen, onClose, onOpenSpeakModal }) => {
 
   return (
     <div className="modal-overlay" onClick={onClose}>
-      <motion.div className="on-dark"
+      <motion.div
         initial={{ opacity: 0, scale: 0.95, y: 15 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.95, y: 15 }}
@@ -49,8 +49,8 @@ export const CostCalculatorModal = ({ isOpen, onClose, onOpenSpeakModal }) => {
           maxWidth: '780px',
           maxHeight: '90vh',
           overflowY: 'auto',
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
+          backgroundColor: 'var(--color-white)',
+          color: 'var(--color-charcoal)',
           padding: '2.5rem',
           position: 'relative',
           borderRadius: '12px',
@@ -64,9 +64,9 @@ export const CostCalculatorModal = ({ isOpen, onClose, onOpenSpeakModal }) => {
             position: 'absolute',
             top: '1.25rem',
             right: '1.25rem',
-            background: 'rgba(255, 255, 255, 0.1)',
+            background: 'var(--color-white)',
             border: 'none',
-            color: 'var(--color-white)',
+            color: 'var(--color-charcoal)',
             borderRadius: '50%',
             width: '36px',
             height: '36px',
@@ -80,14 +80,14 @@ export const CostCalculatorModal = ({ isOpen, onClose, onOpenSpeakModal }) => {
         </button>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.5rem' }}>
-          <Calculator size={26} style={{ color: 'var(--color-sand)' }} />
+          <Calculator size={26} style={{ color: 'var(--color-graphite)' }} />
           <span className="section-tag" style={{ margin: 0 }}>Transparent Pricing</span>
         </div>
 
-        <h2 style={{ color: 'var(--color-white)', fontSize: '1.85rem', marginBottom: '0.5rem' }}>
-          Advithiya Codename Prosperity cost & EMI estimator
+        <h2 style={{ color: 'var(--color-charcoal)', fontSize: '1.85rem', marginBottom: '0.5rem' }}>
+          Advithiya Shreyas cost & EMI estimator
         </h2>
-        <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.9rem', marginBottom: '2rem' }}>
+        <p style={{ color: 'var(--color-graphite)', fontSize: '0.9rem', marginBottom: '2rem' }}>
           Itemized cost calculations with zero hidden multipliers.
         </p>
 
@@ -97,47 +97,47 @@ export const CostCalculatorModal = ({ isOpen, onClose, onOpenSpeakModal }) => {
             onClick={() => setUnitType('2bhk')}
             style={{
               padding: '1.25rem',
-              backgroundColor: unitType === '2bhk' ? 'var(--color-graphite)' : 'rgba(255,255,255,0.04)',
+              backgroundColor: unitType === '2bhk' ? 'var(--color-sand)' : 'var(--color-white)',
               border: '1px solid',
-              borderColor: unitType === '2bhk' ? 'var(--color-terracotta)' : 'rgba(255,255,255,0.1)',
+              borderColor: unitType === '2bhk' ? 'var(--color-terracotta)' : 'rgba(32, 33, 34, 0.15)',
               borderRadius: '8px',
-              color: 'var(--color-white)',
+              color: 'var(--color-charcoal)',
               textAlign: 'left',
               cursor: 'pointer',
               transition: 'all 0.2s ease'
             }}
           >
-            <div style={{ fontSize: '0.8125rem', color: 'var(--color-sand)', fontWeight: 600, fontFamily: 'var(--font-heading)', textTransform: 'uppercase' }}>2 BHK Residence</div>
+            <div style={{ fontSize: '0.8125rem', color: 'var(--color-graphite)', fontWeight: 600, fontFamily: 'var(--font-heading)', textTransform: 'uppercase' }}>2 BHK Residence</div>
             <div style={{ fontSize: '1.25rem', fontWeight: 600, fontFamily: 'var(--font-heading)' }}>1,240 sq. ft. Carpet Area</div>
-            <div style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.7)', marginTop: '0.25rem' }}>Base ₹1.45 Cr*</div>
+            <div style={{ fontSize: '0.9rem', color: 'var(--color-graphite)', marginTop: '0.25rem' }}>Base ₹1.45 Cr*</div>
           </button>
 
           <button
             onClick={() => setUnitType('3bhk')}
             style={{
               padding: '1.25rem',
-              backgroundColor: unitType === '3bhk' ? 'var(--color-graphite)' : 'rgba(255,255,255,0.04)',
+              backgroundColor: unitType === '3bhk' ? 'var(--color-sand)' : 'var(--color-white)',
               border: '1px solid',
-              borderColor: unitType === '3bhk' ? 'var(--color-terracotta)' : 'rgba(255,255,255,0.1)',
+              borderColor: unitType === '3bhk' ? 'var(--color-terracotta)' : 'rgba(32, 33, 34, 0.15)',
               borderRadius: '8px',
-              color: 'var(--color-white)',
+              color: 'var(--color-charcoal)',
               textAlign: 'left',
               cursor: 'pointer',
               transition: 'all 0.2s ease'
             }}
           >
-            <div style={{ fontSize: '0.8125rem', color: 'var(--color-sand)', fontWeight: 600, fontFamily: 'var(--font-heading)', textTransform: 'uppercase' }}>3 BHK Luxury Unit</div>
+            <div style={{ fontSize: '0.8125rem', color: 'var(--color-graphite)', fontWeight: 600, fontFamily: 'var(--font-heading)', textTransform: 'uppercase' }}>3 BHK Luxury Unit</div>
             <div style={{ fontSize: '1.25rem', fontWeight: 600, fontFamily: 'var(--font-heading)' }}>1,890 sq. ft. Carpet Area</div>
-            <div style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.7)', marginTop: '0.25rem' }}>Base ₹2.15 Cr*</div>
+            <div style={{ fontSize: '0.9rem', color: 'var(--color-graphite)', marginTop: '0.25rem' }}>Base ₹2.15 Cr*</div>
           </button>
         </div>
 
         {/* SLIDERS GRID */}
-        <div style={{ backgroundColor: 'rgba(255,255,255,0.04)', padding: '1.5rem', borderRadius: '8px', marginBottom: '2rem', display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+        <div style={{ backgroundColor: 'var(--color-white)', padding: '1.5rem', borderRadius: '8px', marginBottom: '2rem', display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.875rem', marginBottom: '0.4rem' }}>
               <span>Down Payment ({downPaymentPercent}%)</span>
-              <strong style={{ color: 'var(--color-sand)' }}>{formatINR(downPaymentAmount)}</strong>
+              <strong style={{ color: 'var(--color-graphite)' }}>{formatINR(downPaymentAmount)}</strong>
             </div>
             <input
               type="range"
@@ -185,30 +185,30 @@ export const CostCalculatorModal = ({ isOpen, onClose, onOpenSpeakModal }) => {
 
         {/* RESULTS BREAKDOWN */}
         <div className="modal-form-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', marginBottom: '2rem' }}>
-          <div style={{ padding: '1.25rem', backgroundColor: 'var(--color-charcoal)', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.1)' }}>
-            <div style={{ fontSize: '0.8125rem', color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-heading)', textTransform: 'uppercase' }}>Estimated Total Cost</div>
-            <div style={{ fontSize: '1.65rem', fontWeight: 600, color: 'var(--color-white)', fontFamily: 'var(--font-heading)', margin: '0.25rem 0' }}>
+          <div style={{ padding: '1.25rem', backgroundColor: 'var(--color-white)', borderRadius: '8px', border: '1px solid rgba(32, 33, 34, 0.1)' }}>
+            <div style={{ fontSize: '0.8125rem', color: 'var(--color-graphite)', fontFamily: 'var(--font-heading)', textTransform: 'uppercase' }}>Estimated Total Cost</div>
+            <div style={{ fontSize: '1.65rem', fontWeight: 600, color: 'var(--color-charcoal)', fontFamily: 'var(--font-heading)', margin: '0.25rem 0' }}>
               {formatINR(totalPrice)}
             </div>
-            <div style={{ fontSize: '0.75rem', color: 'rgba(255,255,255,0.5)' }}>
+            <div style={{ fontSize: '0.75rem', color: 'var(--color-graphite)' }}>
               Includes GST (5%) & Registration (6.6%)
             </div>
           </div>
 
-          <div style={{ padding: '1.25rem', backgroundColor: 'var(--color-graphite)', borderRadius: '8px', border: '1px solid var(--color-terracotta)' }}>
-            <div style={{ fontSize: '0.8125rem', color: 'var(--color-sand)', fontFamily: 'var(--font-heading)', textTransform: 'uppercase', fontWeight: 600 }}>Estimated Monthly EMI</div>
-            <div style={{ fontSize: '1.65rem', fontWeight: 600, color: 'var(--color-white)', fontFamily: 'var(--font-heading)', margin: '0.25rem 0' }}>
-              {formatINR(emi)} <span style={{ fontSize: '0.85rem', fontWeight: 400, color: 'var(--color-white)' }}>/ mo</span>
+          <div style={{ padding: '1.25rem', backgroundColor: 'var(--color-sand)', borderRadius: '8px', border: '1px solid var(--color-terracotta)' }}>
+            <div style={{ fontSize: '0.8125rem', color: 'var(--color-graphite)', fontFamily: 'var(--font-heading)', textTransform: 'uppercase', fontWeight: 600 }}>Estimated Monthly EMI</div>
+            <div style={{ fontSize: '1.65rem', fontWeight: 600, color: 'var(--color-charcoal)', fontFamily: 'var(--font-heading)', margin: '0.25rem 0' }}>
+              {formatINR(emi)} <span style={{ fontSize: '0.85rem', fontWeight: 400, color: 'var(--color-charcoal)' }}>/ mo</span>
             </div>
-            <div style={{ fontSize: '0.75rem', color: 'rgba(255,255,255,0.7)' }}>
+            <div style={{ fontSize: '0.75rem', color: 'var(--color-graphite)' }}>
               Loan Amount: {formatINR(loanAmount)}
             </div>
           </div>
         </div>
 
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', color: 'rgba(255,255,255,0.6)' }}>
-            <ShieldCheck size={16} style={{ color: 'var(--color-sand)' }} />
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', color: 'var(--color-graphite)' }}>
+            <ShieldCheck size={16} style={{ color: 'var(--color-graphite)' }} />
             <span>Exact bank approval & custom payment schedules provided on request.</span>
           </div>
 

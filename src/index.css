@@ -243,7 +243,7 @@ button:active,
   letter-spacing: 0.16em;
   padding: 0.4rem 1.05rem;
   border-radius: 9999px;
-  background: transparent;
+  background: var(--color-white);
   border: 1px solid rgba(187, 53, 25, 0.35);
   color: var(--color-deep-terracotta);
   margin-bottom: 1.15rem;
@@ -308,6 +308,10 @@ button:active,
   user-select: none;
 }
 
+.section-sand {
+  background-color: var(--color-sand);
+}
+
 .dark-section {
   background-color: var(--color-charcoal);
   color: var(--color-white);
@@ -344,9 +348,9 @@ button:active,
 }
 
 .btn-primary {
-  background-color: var(--color-charcoal);
+  background-color: var(--color-deep-terracotta);
   color: var(--color-white);
-  border-color: var(--color-charcoal);
+  border-color: var(--color-deep-terracotta);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -561,13 +565,18 @@ button:active,
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   z-index: 1000;
   padding: 1.5rem;
   overflow-y: auto;
   overscroll-behavior: contain;
   animation: scaleFadeIn 0.25s var(--ease-out);
+}
+
+/* Centres the panel, but keeps its top reachable when it is taller than the screen */
+.modal-overlay > * {
+  margin: auto;
 }
 
 /* Values Grid Layout */
@@ -945,12 +954,12 @@ button:active,
   align-items: center;
   justify-content: center;
   gap: 0.65rem;
-  background: var(--color-charcoal);
-  color: var(--color-white);
+  background: var(--color-sand);
+  color: var(--color-deep-terracotta);
 }
 
 .floor-plan-card__preview span {
-  color: var(--color-sand);
+  color: var(--color-deep-terracotta);
   font-family: var(--font-heading);
   font-size: 0.8125rem;
   font-weight: 600;

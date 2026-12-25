@@ -14,7 +14,7 @@ export const ContactPage = ({ setActivePage }) => {
     phone: '',
     email: '',
     enquiryType: 'Project Enquiry',
-    projectOfInterest: 'Advithiya Codename Prosperity',
+    projectOfInterest: 'Advithiya Shreyas',
     message: ''
   });
 
@@ -29,19 +29,19 @@ export const ContactPage = ({ setActivePage }) => {
   return (
     <div className="contact-page animate-fade-in" style={{ paddingTop: '5rem' }}>
       {/* 01. HERO */}
-      <section className="on-dark"
+      <section
         style={{
           position: 'relative',
           paddingTop: '6rem',
           paddingBottom: '6rem',
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
+          backgroundColor: 'var(--color-sand)',
+          color: 'var(--color-charcoal)',
           overflow: 'hidden'
         }}
       >
         <motion.div
           initial={{ scale: 1.15, opacity: 0 }}
-          animate={{ scale: 1, opacity: 0.28 }}
+          animate={{ scale: 1, opacity: 0.2 }}
           transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
           style={{
             position: 'absolute',
@@ -52,17 +52,16 @@ export const ContactPage = ({ setActivePage }) => {
             backgroundImage: `url("${assetPath('images/hero image.webp')}")`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
-            filter: 'brightness(0.7)',
-            zIndex: 0
+                        zIndex: 0
           }}
         />
 
         <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
-          <span className="section-tag section-tag-glass">Contact Us</span>
-          <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
+          <span className="section-tag">Contact Us</span>
+          <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
             Let's start a conversation.
           </h1>
-          <p style={{ fontSize: '1.2rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 400, lineHeight: 1.6 }}>
+          <p style={{ fontSize: '1.2rem', color: 'var(--color-charcoal)', fontWeight: 400, lineHeight: 1.6 }}>
             Whether you're exploring a project, looking for more information or interested in working with Advithiya, we're here to help.
           </p>
         </div>
@@ -167,7 +166,7 @@ export const ContactPage = ({ setActivePage }) => {
                         className="form-select"
                         style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', backgroundColor: 'var(--color-white)', borderColor: 'rgba(32, 33, 34, 0.15)' }}
                       >
-                        <option value="Advithiya Codename Prosperity">Advithiya Codename Prosperity (Upcoming)</option>
+                        <option value="Advithiya Shreyas">Advithiya Shreyas (Upcoming)</option>
                         <option value="Advithiya Urban Chalet">Advithiya Urban Chalet (Ongoing)</option>
                         <option value="Advithiya RR Nagar">Advithiya RR Nagar (Launching Soon)</option>
                         <option value="All / General">General</option>
@@ -210,8 +209,8 @@ export const ContactPage = ({ setActivePage }) => {
               <motion.div
                 whileHover={{ y: -4 }}
                 style={{
-                  backgroundColor: 'var(--color-charcoal)',
-                  color: 'var(--color-white)',
+                  backgroundColor: 'var(--color-sand)',
+                  color: 'var(--color-charcoal)',
                   padding: '2.5rem',
                   borderRadius: '8px',
                   boxShadow: '0 20px 40px rgba(32, 33, 34, 0.15)',
@@ -220,22 +219,22 @@ export const ContactPage = ({ setActivePage }) => {
               >
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', fontSize: '1rem' }}>
                   <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
-                    <MapPin size={22} style={{ color: 'var(--color-sand)', flexShrink: 0, marginTop: '2px' }} />
-                    <span style={{ color: 'rgba(255,255,255,0.9)', lineHeight: 1.6 }}>
+                    <MapPin size={22} style={{ color: 'var(--color-graphite)', flexShrink: 0, marginTop: '2px' }} />
+                    <span style={{ color: 'var(--color-graphite)', lineHeight: 1.6 }}>
                       {company.address}
                     </span>
                   </div>
 
                   <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
-                    <Phone size={20} style={{ color: 'var(--color-sand)', flexShrink: 0 }} />
-                    <a href={`tel:${company.phone}`} style={{ color: 'var(--color-white)', textDecoration: 'none', fontWeight: 500 }}>
+                    <Phone size={20} style={{ color: 'var(--color-graphite)', flexShrink: 0 }} />
+                    <a href={`tel:${company.phone}`} style={{ color: 'var(--color-charcoal)', textDecoration: 'none', fontWeight: 500 }}>
                       Phone: {company.phone}
                     </a>
                   </div>
 
                   <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
-                    <Mail size={20} style={{ color: 'var(--color-sand)', flexShrink: 0 }} />
-                    <a href={`mailto:${company.email}`} style={{ color: 'var(--color-white)', textDecoration: 'none' }}>
+                    <Mail size={20} style={{ color: 'var(--color-graphite)', flexShrink: 0 }} />
+                    <a href={`mailto:${company.email}`} style={{ color: 'var(--color-charcoal)', textDecoration: 'none' }}>
                       Email: {company.email}
                     </a>
                   </div>
@@ -300,12 +299,12 @@ export const ContactPage = ({ setActivePage }) => {
       </section>
 
       {/* 07. CLOSING CTA */}
-      <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '5rem 0' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)', padding: '5rem 0' }}>
         <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
-          <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
+          <h2 style={{ color: 'var(--color-terracotta)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
             Looking for a project?
           </h2>
-          <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.0625rem', marginBottom: '2.5rem' }}>
+          <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem', marginBottom: '2.5rem' }}>
             Explore our current developments and find the one that's right for you.
           </p>
 

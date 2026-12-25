@@ -48,7 +48,7 @@ export const Footer = ({ setActivePage, onOpenCharterModal }) => {
             </p>
           </div>
 
-          {/* Navigation: Home | Projects | About Us | Our Standards | Insights | Partner With Us | Contact */}
+          {/* Navigation: Home | Projects | About Us | Advithiya Promise | Insights | Partner With Us | Contact */}
           <div>
             <h4 style={{ color: 'var(--color-white)', fontSize: '1.1rem', marginBottom: '1.25rem', fontFamily: 'var(--font-heading)' }}>
               Navigation
@@ -58,7 +58,7 @@ export const Footer = ({ setActivePage, onOpenCharterModal }) => {
                 { id: 'home', label: 'Home' },
                 { id: 'about', label: 'About Us' },
                 { id: 'projects', label: 'Projects' },
-                { id: 'standards', label: 'Our Standards' },
+                { id: 'standards', label: 'Advithiya Promise' },
                 { id: 'insights', label: 'Insights' },
                 { id: 'partner', label: 'Partner With Us' },
                 { id: 'contact', label: 'Contact' }

@@ -51,14 +51,14 @@ const InsightsFaqSection = ({ category, items }) => {
         style={{
           display: 'flex', justifyContent: 'space-between', alignItems: 'center',
           padding: '1.25rem 1.5rem', cursor: 'pointer', userSelect: 'none',
-          backgroundColor: isOpen ? 'var(--color-charcoal)' : 'var(--color-white)',
+          backgroundColor: isOpen ? 'var(--color-light-sand)' : 'var(--color-white)',
           transition: 'background-color 0.25s ease'
         }}
       >
-        <h3 style={{ margin: 0, fontSize: '1.2rem', fontWeight: 600, color: isOpen ? 'var(--color-white)' : 'var(--color-charcoal)', fontFamily: 'var(--font-heading)' }}>
+        <h3 style={{ margin: 0, fontSize: '1.2rem', fontWeight: 600, color: 'var(--color-charcoal)', fontFamily: 'var(--font-heading)' }}>
           {category}
         </h3>
-        <span style={{ fontSize: '1.5rem', color: isOpen ? 'var(--color-sand)' : 'var(--color-deep-terracotta)', lineHeight: 1, width: '24px', textAlign: 'center' }}>
+        <span style={{ fontSize: '1.5rem', color: 'var(--color-deep-terracotta)', lineHeight: 1, width: '24px', textAlign: 'center' }}>
           {isOpen ? '−' : '+'}
         </span>
       </div>
@@ -138,14 +138,14 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
   if (activeArticle) {
     return (
       <div className="insights-detail-page animate-fade-in" style={{ paddingTop: '5.5rem' }}>
-        <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '4.5rem 0 3.5rem 0' }}>
+        <section style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)', padding: '4.5rem 0 3.5rem 0' }}>
           <div className="container">
             <button
               onClick={() => onSelectArticle(null)}
               style={{
-                background: 'rgba(255, 255, 255, 0.12)',
+                background: 'var(--color-white)',
                 border: 'none',
-                color: 'var(--color-white)',
+                color: 'var(--color-charcoal)',
                 padding: '0.5rem 1rem',
                 borderRadius: '4px',
                 fontFamily: 'var(--font-body)',
@@ -161,22 +161,22 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
               <span>Back to All Insights</span>
             </button>
 
-            <div style={{ fontSize: '0.8125rem', color: 'var(--color-sand)', fontWeight: 600, fontFamily: 'var(--font-heading)', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '0.75rem' }}>
+            <div style={{ fontSize: '0.8125rem', color: 'var(--color-deep-terracotta)', fontWeight: 600, fontFamily: 'var(--font-heading)', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '0.75rem' }}>
               {activeArticle.category} • {activeArticle.readTime}
             </div>
 
-            <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1.25rem', lineHeight: 1.15 }}>
+            <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1.25rem', lineHeight: 1.15 }}>
               {activeArticle.title}
             </h1>
 
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', paddingTop: '1rem', borderTop: '1px solid rgba(255, 255, 255, 0.15)', fontSize: '0.85rem', color: 'rgba(255, 255, 255, 0.7)' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', paddingTop: '1rem', borderTop: '1px solid rgba(32, 33, 34, 0.1)', fontSize: '0.85rem', color: 'var(--color-graphite)' }}>
               <div>Published: {activeArticle.date} • Advithiya Editorial</div>
               <button
                 onClick={() => handleShare(activeArticle)}
                 style={{
                   background: 'none',
                   border: 'none',
-                  color: 'var(--color-sand)',
+                  color: 'var(--color-graphite)',
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
@@ -231,19 +231,19 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
   return (
     <div className="insights-page animate-fade-in" style={{ paddingTop: '5rem' }}>
       {/* 01. HERO */}
-      <section className="on-dark"
+      <section
         style={{
           position: 'relative',
           paddingTop: '6rem',
           paddingBottom: '6rem',
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
+          backgroundColor: 'var(--color-sand)',
+          color: 'var(--color-charcoal)',
           overflow: 'hidden'
         }}
       >
         <motion.div
           initial={{ scale: 1.15, opacity: 0 }}
-          animate={{ scale: 1, opacity: 0.28 }}
+          animate={{ scale: 1, opacity: 0.2 }}
           transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
           style={{
             position: 'absolute',
@@ -254,17 +254,16 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
             backgroundImage: `url(${assetPath('images/shreyas_interior.webp')})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
-            filter: 'brightness(0.7)',
-            zIndex: 0
+                        zIndex: 0
           }}
         />
 
         <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
-          <span className="section-tag section-tag-glass">Insights</span>
-          <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
+          <span className="section-tag">Insights</span>
+          <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
             Ideas for better decisions.
           </h1>
-          <p style={{ fontSize: '1.2rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 400, lineHeight: 1.6 }}>
+          <p style={{ fontSize: '1.2rem', color: 'var(--color-charcoal)', fontWeight: 400, lineHeight: 1.6 }}>
             Perspectives on real estate, homebuying, design, locations and responsible development.
           </p>
         </div>
@@ -366,13 +365,13 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
       </section>
 
 
-      <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '5rem 0' }}>
+      <section style={{ backgroundColor: 'var(--color-light-sand)', color: 'var(--color-charcoal)', padding: '5rem 0' }}>
         <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
           <span className="section-tag">Direct Dialogue</span>
-          <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
+          <h2 style={{ color: 'var(--color-terracotta)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
             Have a question we haven't answered?
           </h2>
-          <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.0625rem', lineHeight: 1.7, marginBottom: '2.5rem' }}>
+          <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem', lineHeight: 1.7, marginBottom: '2.5rem' }}>
             Speak with the Advithiya team for information about our projects, plans and documentation.
           </p>
 

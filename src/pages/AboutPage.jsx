@@ -160,19 +160,19 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
     <>
       <div className="about-page animate-fade-in" style={{ paddingTop: '5rem' }}>
         {/* 01. HERO */}
-        <section className="on-dark"
+        <section
           style={{
             position: 'relative',
             paddingTop: '6rem',
             paddingBottom: '6rem',
-            backgroundColor: 'var(--color-charcoal)',
-            color: 'var(--color-white)',
+            backgroundColor: 'var(--color-sand)',
+            color: 'var(--color-charcoal)',
             overflow: 'hidden'
           }}
         >
           <motion.div
             initial={{ scale: 1.15, opacity: 0 }}
-            animate={{ scale: 1, opacity: 0.25 }}
+            animate={{ scale: 1, opacity: 0.2 }}
             transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
             style={{
               position: 'absolute',
@@ -183,18 +183,17 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
               backgroundImage: `url(${assetPath('images/About_us_hero_image.webp')})`,
               backgroundSize: 'cover',
               backgroundPosition: 'center',
-              filter: 'brightness(0.7)',
-              zIndex: 0
+                            zIndex: 0
             }}
           />
 
           <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
-            <span className="section-tag section-tag-glass">About Advithiya</span>
-            <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
+            <span className="section-tag">About Advithiya</span>
+            <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
               Building with purpose. <br />
               <span style={{ color: 'var(--color-terracotta)' }}>Thinking ahead.</span>
             </h1>
-            <p style={{ fontSize: '1.25rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 400, lineHeight: 1.6 }}>
+            <p style={{ fontSize: '1.25rem', color: 'var(--color-charcoal)', fontWeight: 400, lineHeight: 1.6 }}>
               Advithiya creates residential and commercial developments with a focus on practical design, responsible development and lasting customer relationships.
             </p>
           </div>
@@ -396,20 +395,20 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
             >
-              <span>Explore Our Standards</span>
+              <span>Explore the Advithiya Promise</span>
               <ArrowRight size={16} />
             </button>
           </div>
         </section>
 
         {/* 06. CLOSING */}
-        <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '5rem 0' }}>
+        <section style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)', padding: '5rem 0' }}>
           <div className="container" style={{ maxWidth: '900px', textAlign: 'center' }}>
             <span className="section-tag">Explore Advithiya</span>
-            <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
+            <h2 style={{ color: 'var(--color-terracotta)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
               Crafting possibilities for better urban living.
             </h2>
-            <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.0625rem', marginBottom: '2.5rem' }}>
+            <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem', marginBottom: '2.5rem' }}>
               Explore the developments taking shape with Advithiya.
             </p>
 

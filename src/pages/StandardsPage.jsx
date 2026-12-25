@@ -35,19 +35,19 @@ export const StandardsPage = ({ setActivePage, onOpenCharterModal }) => {
   return (
     <div className="standards-page animate-fade-in" style={{ paddingTop: '5rem' }}>
       {/* 01. HERO */}
-      <section className="on-dark"
+      <section
         style={{
           position: 'relative',
           paddingTop: '6rem',
           paddingBottom: '6rem',
-          backgroundColor: 'var(--color-charcoal)',
-          color: 'var(--color-white)',
+          backgroundColor: 'var(--color-sand)',
+          color: 'var(--color-charcoal)',
           overflow: 'hidden'
         }}
       >
         <motion.div
           initial={{ scale: 1.15, opacity: 0 }}
-          animate={{ scale: 1, opacity: 0.34 }}
+          animate={{ scale: 1, opacity: 0.2 }}
           transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
           style={{
             position: 'absolute',
@@ -58,20 +58,19 @@ export const StandardsPage = ({ setActivePage, onOpenCharterModal }) => {
             backgroundImage: `url(${assetPath('images/material_texture.webp')})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
-            filter: 'brightness(0.7)',
-            zIndex: 0
+                        zIndex: 0
           }}
         />
 
         <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
-          <span className="section-tag section-tag-glass">Our Standards</span>
-          <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
+          <span className="section-tag">Advithiya Promise</span>
+          <h1 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
             Trust is designed into every step.
           </h1>
-          <p style={{ fontSize: '1.25rem', color: 'rgba(255, 255, 255, 0.9)', fontWeight: 400, lineHeight: 1.6, marginBottom: '0.75rem' }}>
+          <p style={{ fontSize: '1.25rem', color: 'var(--color-charcoal)', fontWeight: 400, lineHeight: 1.6, marginBottom: '0.75rem' }}>
             The way a development is planned, built and delivered matters as much as the finished space.
           </p>
-          <p style={{ fontSize: '1.0625rem', color: 'rgba(255, 255, 255, 0.75)', fontWeight: 400 }}>
+          <p style={{ fontSize: '1.0625rem', color: 'var(--color-charcoal)', fontWeight: 400 }}>
             Our standards are built around quality, responsible development and transparent customer relationships.
           </p>
         </div>
@@ -230,11 +229,11 @@ export const StandardsPage = ({ setActivePage, onOpenCharterModal }) => {
       </section>
 
       {/* 05. CUSTOMER CHARTER */}
-      <section className="section-padding on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)' }}>
+      <section className="section-padding" style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)' }}>
         <div className="container" style={{ maxWidth: '880px' }}>
           <div style={{ textAlign: 'center', marginBottom: '3.5rem' }}>
             <span className="section-tag">Customer Charter</span>
-            <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '0.75rem' }}>
+            <h2 style={{ color: 'var(--color-charcoal)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '0.75rem' }}>
               Clear information. Respectful guidance. Accountable delivery.
             </h2>
           </div>
@@ -245,8 +244,8 @@ export const StandardsPage = ({ setActivePage, onOpenCharterModal }) => {
                 key={i}
                 whileHover={{ x: 6 }}
                 style={{
-                  backgroundColor: 'rgba(255, 255, 255, 0.06)',
-                  border: '1px solid rgba(255, 255, 255, 0.12)',
+                  backgroundColor: 'var(--color-white)',
+                  border: '1px solid rgba(32, 33, 34, 0.1)',
                   borderRadius: '8px',
                   padding: '1.75rem 2rem',
                   display: 'flex',
@@ -258,10 +257,10 @@ export const StandardsPage = ({ setActivePage, onOpenCharterModal }) => {
                   0{i + 1}
                 </div>
                 <div>
-                  <h3 style={{ color: 'var(--color-white)', fontSize: '1.3rem', marginBottom: '0.35rem' }}>
+                  <h3 style={{ color: 'var(--color-charcoal)', fontSize: '1.3rem', marginBottom: '0.35rem' }}>
                     {c.title}
                   </h3>
-                  <p style={{ color: 'rgba(255, 255, 255, 0.8)', fontSize: '1.0625rem', margin: 0, lineHeight: 1.6 }}>
+                  <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem', margin: 0, lineHeight: 1.6 }}>
                     {c.desc}
                   </p>
                 </div>
@@ -337,9 +336,9 @@ export const StandardsPage = ({ setActivePage, onOpenCharterModal }) => {
       </section>
 
       {/* 07. CLOSING */}
-      <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '5rem 0' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', color: 'var(--color-charcoal)', padding: '5rem 0' }}>
         <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
-          <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '2rem' }}>
+          <h2 style={{ color: 'var(--color-terracotta)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '2rem' }}>
             See the plan. Know the progress. Choose with confidence.
           </h2>
 

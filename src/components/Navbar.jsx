@@ -27,10 +27,9 @@ export const Navbar = ({
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'About Us' },
     { id: 'projects', label: 'Projects' },
-    { id: 'standards', label: 'Our Standards' },
+    { id: 'standards', label: 'Advithiya Promise' },
     { id: 'insights', label: 'Insights' },
-    { id: 'partner', label: 'Partner With Us' },
-    { id: 'contact', label: 'Contact' }
+    { id: 'partner', label: 'Partner With Us' }
   ];
 
   const handleNavClick = (pageId) => {
@@ -143,7 +142,7 @@ export const Navbar = ({
             top: '100%',
             left: 0,
             right: 0,
-            backgroundColor: 'rgba(250, 246, 240, 0.98)',
+            backgroundColor: 'var(--color-light-sand)',
             backdropFilter: 'blur(16px)',
             WebkitBackdropFilter: 'blur(16px)',
             borderBottom: '1px solid rgba(32, 33, 34, 0.1)',
@@ -174,6 +173,17 @@ export const Navbar = ({
               {item.label}
             </button>
           ))}
+          <button
+            className="btn btn-orange"
+            onClick={() => {
+              setMobileMenuOpen(false);
+              onOpenSpeakModal();
+            }}
+            style={{ alignSelf: 'flex-start', marginTop: '0.5rem' }}
+          >
+            <span>Speak to Our Team</span>
+            <ArrowRight size={16} />
+          </button>
         </div>
       )}
 
