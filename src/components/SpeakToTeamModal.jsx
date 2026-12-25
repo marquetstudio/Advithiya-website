@@ -33,13 +33,13 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
   return (
     <div className="modal-overlay" onClick={onClose}>
       <div
-        className="glass-card"
+        className="glass-card on-dark"
         onClick={(e) => e.stopPropagation()}
         style={{
           width: '100%',
           maxWidth: '560px',
-          backgroundColor: '#4A3428',
-          color: '#FFFFFF',
+          backgroundColor: 'var(--color-charcoal)',
+          color: 'var(--color-white)',
           padding: '2.5rem',
           position: 'relative',
           borderRadius: '12px',
@@ -55,7 +55,7 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
             right: '1.25rem',
             background: 'rgba(255, 255, 255, 0.1)',
             border: 'none',
-            color: '#FFFFFF',
+            color: 'var(--color-white)',
             borderRadius: '50%',
             width: '36px',
             height: '36px',
@@ -70,8 +70,8 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
 
         {submitted ? (
           <div style={{ textAlign: 'center', padding: '2rem 1rem' }}>
-            <CheckCircle2 size={54} style={{ color: '#A6462A', margin: '0 auto 1.25rem auto' }} />
-            <h3 style={{ color: '#FFFFFF', marginBottom: '0.75rem' }}>Thank You for Reaching Out</h3>
+            <CheckCircle2 size={54} style={{ color: 'var(--color-terracotta)', margin: '0 auto 1.25rem auto' }} />
+            <h3 style={{ color: 'var(--color-white)', marginBottom: '0.75rem' }}>Thank you for reaching out</h3>
             <p style={{ color: 'rgba(255, 255, 255, 0.8)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
               Your inquiry has been routed directly to our project team at <strong>{company.email}</strong>. A representative will contact you within 2 business hours.
             </p>
@@ -83,7 +83,7 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
           <div>
             <div style={{ marginBottom: '1.75rem' }}>
               <span className="section-tag">Direct Inquiry</span>
-              <h3 style={{ color: '#FFFFFF', marginTop: '0.5rem' }}>Speak to Our Team</h3>
+              <h3 style={{ color: 'var(--color-white)', marginTop: '0.5rem' }}>Speak to our team</h3>
               <p style={{ color: 'rgba(255, 255, 255, 0.7)', fontSize: '0.875rem' }}>
                 No hard selling. We share transparent facts, layout plans, and pricing on request.
               </p>
@@ -134,7 +134,7 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
                     className="form-select"
                     value={formData.enquiryType}
                     onChange={(e) => setFormData({ ...formData, enquiryType: e.target.value })}
-                    style={{ backgroundColor: '#563D2F', color: '#FFFFFF' }}
+                    style={{ backgroundColor: 'var(--color-graphite)', color: 'var(--color-white)' }}
                   >
                     <option>Schedule Site Visit</option>
                     <option>Request Pricing & Cost Sheet</option>
@@ -148,7 +148,7 @@ export const SpeakToTeamModal = ({ isOpen, onClose, defaultProject = '' }) => {
                     className="form-select"
                     value={formData.project}
                     onChange={(e) => setFormData({ ...formData, project: e.target.value })}
-                    style={{ backgroundColor: '#563D2F', color: '#FFFFFF' }}
+                    style={{ backgroundColor: 'var(--color-graphite)', color: 'var(--color-white)' }}
                   >
                     {projects.map((p) => (
                       <option key={p.id} value={p.name}>{p.name}</option>

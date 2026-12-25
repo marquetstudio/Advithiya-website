@@ -37,13 +37,13 @@ export const PartnerPage = () => {
   return (
     <div className="partner-page animate-fade-in" style={{ paddingTop: '5rem' }}>
       {/* 01. HERO */}
-      <section
+      <section className="on-dark"
         style={{
           position: 'relative',
           paddingTop: '6rem',
           paddingBottom: '6rem',
-          backgroundColor: '#4A3428',
-          color: '#FFFFFF',
+          backgroundColor: 'var(--color-charcoal)',
+          color: 'var(--color-white)',
           overflow: 'hidden'
         }}
       >
@@ -69,51 +69,51 @@ export const PartnerPage = () => {
 
         <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
           <span className="section-tag section-tag-glass">Partner With Advithiya</span>
-          <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(2.5rem, 5vw, 4.25rem)', marginBottom: '1.25rem' }}>
+          <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
             Let's build what's next, together.
           </h1>
-          <p style={{ fontSize: '1.2rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 300, lineHeight: 1.6 }}>
+          <p style={{ fontSize: '1.2rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 400, lineHeight: 1.6 }}>
             Whether you bring a development opportunity, market expertise or capabilities that strengthen our projects, we welcome the opportunity to explore a partnership.
           </p>
         </div>
       </section>
 
       {/* 02. LANDOWNERS, 03. CHANNEL PARTNERS, 04. VENDORS & CONSULTANTS */}
-      <section className="section-padding" style={{ backgroundColor: '#FFFFFF' }}>
+      <section className="section-padding" style={{ backgroundColor: 'var(--color-white)' }}>
         <div className="container">
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2.5rem', marginBottom: '4rem' }}>
             {/* 02. LANDOWNERS */}
             <motion.div
               whileHover={{ y: -6 }}
               style={{
-                backgroundColor: '#F8F9FA',
+                backgroundColor: 'var(--color-light-sand)',
                 padding: '2.5rem',
                 borderRadius: '8px',
-                border: '1px solid rgba(74, 52, 40, 0.08)',
+                border: '1px solid rgba(32, 33, 34, 0.08)',
                 display: 'flex',
                 flexDirection: 'column',
                 justifyContent: 'space-between'
               }}
             >
               <div>
-                <div style={{ width: '52px', height: '52px', borderRadius: '8px', backgroundColor: 'rgba(166, 70, 42, 0.12)', color: '#A6462A', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1.5rem' }}>
+                <div style={{ width: '52px', height: '52px', borderRadius: '8px', backgroundColor: 'var(--color-sand)', color: 'var(--color-graphite)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1.5rem' }}>
                   <Building2 size={26} />
                 </div>
 
                 <span className="section-tag" style={{ marginBottom: '0.5rem' }}>Landowners</span>
-                <h2 style={{ fontSize: '1.5rem', color: '#4A3428', marginBottom: '0.5rem' }}>
+                <h2 style={{ fontSize: '1.5rem', color: 'var(--color-charcoal)', marginBottom: '0.5rem' }}>
                   Have a development opportunity?
                 </h2>
 
-                <div style={{ color: '#A6462A', fontWeight: 600, fontSize: '0.95rem', marginBottom: '1rem' }}>
+                <div style={{ color: 'var(--color-deep-terracotta)', fontWeight: 500, fontSize: '0.95rem', marginBottom: '1rem' }}>
                   The right development begins with the right opportunity.
                 </div>
 
-                <p style={{ fontSize: '0.95rem', color: '#626E7A', lineHeight: 1.65, marginBottom: '1rem' }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--color-graphite)', lineHeight: 1.65, marginBottom: '1rem' }}>
                   We work with landowners looking to explore the potential of their property through development or joint development.
                 </p>
 
-                <p style={{ fontSize: '0.95rem', color: '#626E7A', lineHeight: 1.65, marginBottom: '1.5rem' }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--color-graphite)', lineHeight: 1.65, marginBottom: '1.5rem' }}>
                   Our team evaluates opportunities across location, planning, development potential, commercial considerations and execution to determine the right way forward.
                 </p>
               </div>
@@ -131,30 +131,30 @@ export const PartnerPage = () => {
             <motion.div
               whileHover={{ y: -6 }}
               style={{
-                backgroundColor: '#F8F9FA',
+                backgroundColor: 'var(--color-light-sand)',
                 padding: '2.5rem',
                 borderRadius: '8px',
-                border: '1px solid rgba(74, 52, 40, 0.08)',
+                border: '1px solid rgba(32, 33, 34, 0.08)',
                 display: 'flex',
                 flexDirection: 'column',
                 justifyContent: 'space-between'
               }}
             >
               <div>
-                <div style={{ width: '52px', height: '52px', borderRadius: '8px', backgroundColor: 'rgba(166, 70, 42, 0.12)', color: '#A6462A', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1.5rem' }}>
+                <div style={{ width: '52px', height: '52px', borderRadius: '8px', backgroundColor: 'var(--color-sand)', color: 'var(--color-graphite)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1.5rem' }}>
                   <Users size={26} />
                 </div>
 
                 <span className="section-tag" style={{ marginBottom: '0.5rem' }}>Channel Partners</span>
-                <h2 style={{ fontSize: '1.5rem', color: '#4A3428', marginBottom: '1rem' }}>
+                <h2 style={{ fontSize: '1.5rem', color: 'var(--color-charcoal)', marginBottom: '1rem' }}>
                   Grow with Advithiya.
                 </h2>
 
-                <p style={{ fontSize: '0.95rem', color: '#626E7A', lineHeight: 1.65, marginBottom: '1rem' }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--color-graphite)', lineHeight: 1.65, marginBottom: '1rem' }}>
                   We work with channel partners who understand their markets and value responsible selling.
                 </p>
 
-                <p style={{ fontSize: '0.95rem', color: '#626E7A', lineHeight: 1.65, marginBottom: '1.5rem' }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--color-graphite)', lineHeight: 1.65, marginBottom: '1.5rem' }}>
                   Our partners have access to relevant project information and sales collateral, supported by clear processes and responsive communication.
                 </p>
               </div>
@@ -172,30 +172,30 @@ export const PartnerPage = () => {
             <motion.div
               whileHover={{ y: -6 }}
               style={{
-                backgroundColor: '#F8F9FA',
+                backgroundColor: 'var(--color-light-sand)',
                 padding: '2.5rem',
                 borderRadius: '8px',
-                border: '1px solid rgba(74, 52, 40, 0.08)',
+                border: '1px solid rgba(32, 33, 34, 0.08)',
                 display: 'flex',
                 flexDirection: 'column',
                 justifyContent: 'space-between'
               }}
             >
               <div>
-                <div style={{ width: '52px', height: '52px', borderRadius: '8px', backgroundColor: 'rgba(166, 70, 42, 0.12)', color: '#A6462A', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1.5rem' }}>
+                <div style={{ width: '52px', height: '52px', borderRadius: '8px', backgroundColor: 'var(--color-sand)', color: 'var(--color-graphite)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1.5rem' }}>
                   <HardHat size={26} />
                 </div>
 
                 <span className="section-tag" style={{ marginBottom: '0.5rem' }}>Vendors & Consultants</span>
-                <h2 style={{ fontSize: '1.5rem', color: '#4A3428', marginBottom: '1rem' }}>
+                <h2 style={{ fontSize: '1.5rem', color: 'var(--color-charcoal)', marginBottom: '1rem' }}>
                   Bring your expertise to our projects.
                 </h2>
 
-                <p style={{ fontSize: '0.95rem', color: '#626E7A', lineHeight: 1.65, marginBottom: '1rem' }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--color-graphite)', lineHeight: 1.65, marginBottom: '1rem' }}>
                   We work with suppliers, contractors, consultants and specialists across the disciplines that support real estate development.
                 </p>
 
-                <p style={{ fontSize: '0.95rem', color: '#626E7A', lineHeight: 1.65, marginBottom: '1.5rem' }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--color-graphite)', lineHeight: 1.65, marginBottom: '1.5rem' }}>
                   If your organisation can contribute to the planning, development or delivery of our projects, we'd like to hear from you.
                 </p>
               </div>
@@ -211,29 +211,29 @@ export const PartnerPage = () => {
           </div>
 
           {/* 05. CLOSING CTA & ENQUIRY FORM */}
-          <div ref={enquiryFormRef} style={{ maxWidth: '720px', margin: '0 auto', backgroundColor: '#F8F9FA', padding: '3rem', borderRadius: '8px', border: '1px solid rgba(74, 52, 40,0.1)' }}>
+          <div ref={enquiryFormRef} style={{ maxWidth: '720px', margin: '0 auto', backgroundColor: 'var(--color-light-sand)', padding: '3rem', borderRadius: '8px', border: '1px solid rgba(32, 33, 34, 0.1)' }}>
             <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
               <span className="section-tag">Partnership Enquiry</span>
-              <h2 style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)', color: '#4A3428', marginBottom: '0.75rem' }}>
+              <h2 style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)', color: 'var(--color-charcoal)', marginBottom: '0.75rem' }}>
                 Have an opportunity to discuss?
               </h2>
-              <p style={{ color: '#626E7A', fontSize: '1.05rem', margin: 0 }}>
+              <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem', margin: 0 }}>
                 Tell us a little about what you bring to the table, and we'll connect you with the right Advithiya team.
               </p>
             </div>
 
             {formSubmitted ? (
               <div style={{ textAlign: 'center', padding: '2rem 0' }}>
-                <CheckCircle2 size={54} style={{ color: '#A6462A', margin: '0 auto 1rem auto' }} />
-                <h3 style={{ color: '#4A3428' }}>Enquiry Received</h3>
-                <p style={{ color: '#626E7A' }}>
+                <CheckCircle2 size={54} style={{ color: 'var(--color-terracotta)', margin: '0 auto 1rem auto' }} />
+                <h3 style={{ color: 'var(--color-charcoal)' }}>Enquiry received</h3>
+                <p style={{ color: 'var(--color-graphite)' }}>
                   Thank you. An Advithiya team member will connect with you shortly.
                 </p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
                 <div>
-                  <label style={{ display: 'block', marginBottom: '0.4rem', color: '#4A3428', fontWeight: 600, fontSize: '0.9rem' }}>
+                  <label style={{ display: 'block', marginBottom: '0.4rem', color: 'var(--color-charcoal)', fontWeight: 500, fontSize: '0.9rem' }}>
                     Partnership Category
                   </label>
                   <select
@@ -243,7 +243,7 @@ export const PartnerPage = () => {
                       setPartnerType(e.target.value);
                     }}
                     className="form-select"
-                    style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', backgroundColor: '#FFFFFF', borderColor: 'rgba(74, 52, 40,0.15)' }}
+                    style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', backgroundColor: 'var(--color-white)', borderColor: 'rgba(32, 33, 34, 0.15)' }}
                   >
                     <option value="Land Partnership">Land Partnership</option>
                     <option value="Channel Partnership">Channel Partnership</option>
@@ -252,7 +252,7 @@ export const PartnerPage = () => {
                 </div>
 
                 <div>
-                  <label style={{ display: 'block', marginBottom: '0.4rem', color: '#4A3428', fontWeight: 600, fontSize: '0.9rem' }}>
+                  <label style={{ display: 'block', marginBottom: '0.4rem', color: 'var(--color-charcoal)', fontWeight: 500, fontSize: '0.9rem' }}>
                     Full Name / Organization *
                   </label>
                   <input
@@ -261,13 +261,13 @@ export const PartnerPage = () => {
                     placeholder="Enter your name or company"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', border: '1px solid rgba(74, 52, 40,0.15)', backgroundColor: '#FFFFFF' }}
+                    style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', border: '1px solid rgba(32, 33, 34, 0.15)', backgroundColor: 'var(--color-white)' }}
                   />
                 </div>
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.25rem' }}>
                   <div>
-                    <label style={{ display: 'block', marginBottom: '0.4rem', color: '#4A3428', fontWeight: 600, fontSize: '0.9rem' }}>
+                    <label style={{ display: 'block', marginBottom: '0.4rem', color: 'var(--color-charcoal)', fontWeight: 500, fontSize: '0.9rem' }}>
                       Phone Number *
                     </label>
                     <input
@@ -276,12 +276,12 @@ export const PartnerPage = () => {
                       placeholder="+91 Phone number"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', border: '1px solid rgba(74, 52, 40,0.15)', backgroundColor: '#FFFFFF' }}
+                      style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', border: '1px solid rgba(32, 33, 34, 0.15)', backgroundColor: 'var(--color-white)' }}
                     />
                   </div>
 
                   <div>
-                    <label style={{ display: 'block', marginBottom: '0.4rem', color: '#4A3428', fontWeight: 600, fontSize: '0.9rem' }}>
+                    <label style={{ display: 'block', marginBottom: '0.4rem', color: 'var(--color-charcoal)', fontWeight: 500, fontSize: '0.9rem' }}>
                       Email Address *
                     </label>
                     <input
@@ -290,13 +290,13 @@ export const PartnerPage = () => {
                       placeholder="name@example.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', border: '1px solid rgba(74, 52, 40,0.15)', backgroundColor: '#FFFFFF' }}
+                      style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', border: '1px solid rgba(32, 33, 34, 0.15)', backgroundColor: 'var(--color-white)' }}
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label style={{ display: 'block', marginBottom: '0.4rem', color: '#4A3428', fontWeight: 600, fontSize: '0.9rem' }}>
+                  <label style={{ display: 'block', marginBottom: '0.4rem', color: 'var(--color-charcoal)', fontWeight: 500, fontSize: '0.9rem' }}>
                     Tell us what you bring to the table *
                   </label>
                   <textarea
@@ -305,7 +305,7 @@ export const PartnerPage = () => {
                     placeholder="Provide details about your land parcel, network, services, or expertise..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', border: '1px solid rgba(74, 52, 40,0.15)', backgroundColor: '#FFFFFF', resize: 'vertical' }}
+                    style={{ width: '100%', padding: '0.85rem', borderRadius: '4px', border: '1px solid rgba(32, 33, 34, 0.15)', backgroundColor: 'var(--color-white)', resize: 'vertical' }}
                   />
                 </div>
 

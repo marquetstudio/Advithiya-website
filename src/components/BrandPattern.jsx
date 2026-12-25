@@ -1,34 +1,13 @@
 import React from 'react';
-import { assetPath } from '../utils/assetPath';
-export const BrandPattern = ({ opacity = 0.05, className = '' }) => {
-  return (
-    <div
-      className={`brand-pattern-bg ${className}`}
-      style={{
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        right: 0,
-        bottom: 0,
-        pointerEvents: 'none',
-        opacity: opacity,
-        zIndex: 0,
-        overflow: 'hidden'
-      }}
-    >
-      <img 
-        src={assetPath('images/advithiya_logo_monogram.png')} 
-        alt="" 
-        style={{
-          width: '120%',
-          height: '120%',
-          objectFit: 'contain',
-          objectPosition: 'center',
-          transform: 'translate(0, 0)'
-        }} 
-      />
-    </div>
-  );
-};
+
+// Supergraphic: an enlarged section of the symbol, cropped by its container on
+// the right and bottom. "Tonal on charcoal" version, for use behind text.
+export const BrandPattern = ({ className = '' }) => (
+  <div className={`brand-supergraphic ${className}`} aria-hidden="true">
+    <svg viewBox="0 0 276.29 262.42" fill="currentColor">
+      <path d="M 276.281 249.344 L 250.179 249.344 L 213.5 181.57 C 218.773 174.316 223.515 165.535 227.285 157.691 Z M 154.84 144.809 C 147.379 154.059 132.547 169.828 110.351 181.629 L 141.621 119.75 Z M 175.574 146.285 L 141.297 81.266 L 75.039 212.375 C 142.89 200.18 175.574 146.293 175.574 146.293 M 218.437 249.125 L 203.617 220.398 C 196.058 228.004 183.922 238.941 167.988 249.125 L 129.257 249.125 C 171.621 232.512 198.468 199.965 198.793 199.562 L 207.297 189.031 L 238.308 249.125 Z M 40.273 237.422 L 141.996 49.457 L 196.066 149.367 C 189.531 160.695 181.59 171.039 172.238 180.359 C 130.726 221.785 71.238 233.891 40.265 237.414 M 0 262.375 L 19.703 262.414 L 19.785 262.414 C 25.058 262.414 124.257 261.508 188.871 197.019 C 196.175 189.738 202.722 181.922 208.527 173.625 C 212.679 167.66 218.027 159.258 222.828 149.367 L 222.757 149.246 C 235.613 122.406 242.101 91.406 242.101 56.523 L 218.578 56.523 C 218.578 80.715 215.133 102.754 208.293 122.484 L 141.996 0 Z" />
+    </svg>
+  </div>
+);
 
 export default BrandPattern;

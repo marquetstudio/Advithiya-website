@@ -89,7 +89,7 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
       style={{
         position: 'fixed',
         inset: 0,
-        backgroundColor: 'rgba(49, 33, 25, 0.6)',
+        backgroundColor: 'rgba(32, 33, 34, 0.6)',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -125,10 +125,10 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
 
           <div>
             <span className="section-tag">Leadership Profile</span>
-            <h2 id="team-profile-title" style={{ fontSize: 'clamp(1.75rem, 4vw, 2.5rem)', marginBottom: '0.65rem' }}>
+            <h2 id="team-profile-title" style={{ fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '0.65rem' }}>
               {selectedMember.name}
             </h2>
-            <p style={{ color: '#A6462A', fontSize: '0.95rem', fontWeight: 600, lineHeight: 1.55, marginBottom: '1.35rem' }}>
+            <p style={{ color: 'var(--color-deep-terracotta)', fontSize: '0.95rem', fontWeight: 500, lineHeight: 1.55, marginBottom: '1.35rem' }}>
               {selectedMember.title}
             </p>
 
@@ -140,13 +140,13 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
               </div>
             )}
             {!selectedMember.details && selectedMember.experience && (
-              <p style={{ fontSize: '0.9rem', color: '#8A7563', letterSpacing: '0.05em' }}>
+              <p style={{ fontSize: '0.9rem', color: 'var(--color-graphite)', letterSpacing: '0.05em' }}>
                 {selectedMember.experience}
               </p>
             )}
 
             <h3 style={{ fontSize: '1rem', margin: '1.6rem 0 0.6rem' }}>Profile</h3>
-            <p style={{ color: '#626E7A', fontSize: '0.98rem', lineHeight: 1.75, margin: 0 }}>
+            <p style={{ color: 'var(--color-graphite)', fontSize: '0.98rem', lineHeight: 1.75, margin: 0 }}>
               {selectedMember.bio}
             </p>
           </div>
@@ -160,13 +160,13 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
     <>
       <div className="about-page animate-fade-in" style={{ paddingTop: '5rem' }}>
         {/* 01. HERO */}
-        <section
+        <section className="on-dark"
           style={{
             position: 'relative',
             paddingTop: '6rem',
             paddingBottom: '6rem',
-            backgroundColor: '#4A3428',
-            color: '#FFFFFF',
+            backgroundColor: 'var(--color-charcoal)',
+            color: 'var(--color-white)',
             overflow: 'hidden'
           }}
         >
@@ -190,18 +190,18 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
 
           <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
             <span className="section-tag section-tag-glass">About Advithiya</span>
-            <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(2.5rem, 5vw, 4.25rem)', marginBottom: '1.25rem' }}>
+            <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
               Building with purpose. <br />
-              <span style={{ color: '#A6462A' }}>Thinking ahead.</span>
+              <span style={{ color: 'var(--color-terracotta)' }}>Thinking ahead.</span>
             </h1>
-            <p style={{ fontSize: '1.25rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 300, lineHeight: 1.6 }}>
+            <p style={{ fontSize: '1.25rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 400, lineHeight: 1.6 }}>
               Advithiya creates residential and commercial developments with a focus on practical design, responsible development and lasting customer relationships.
             </p>
           </div>
         </section>
 
         {/* 02. WHO WE ARE */}
-        <section className="section-padding" style={{ backgroundColor: '#FFFFFF' }}>
+        <section className="section-padding" style={{ backgroundColor: 'var(--color-white)' }}>
           <div className="container">
             <div
               style={{
@@ -221,7 +221,7 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
                   position: 'relative',
                   overflow: 'hidden',
                   borderRadius: '8px',
-                  boxShadow: '0 20px 45px rgba(74, 52, 40, 0.08)',
+                  boxShadow: '0 20px 45px rgba(32, 33, 34, 0.08)',
                   height: '100%',
                   minHeight: '480px'
                 }}
@@ -252,13 +252,13 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.6rem',
-                    color: '#A6462A',
-                    fontSize: '0.85rem',
-                    fontWeight: 700,
+                    color: 'var(--color-deep-terracotta)',
+                    fontSize: '0.8125rem',
+                    fontWeight: 600,
                     letterSpacing: '0.14em',
                     textTransform: 'uppercase',
                     marginBottom: '1.25rem',
-                    fontFamily: "'Josefin Sans', sans-serif"
+                    fontFamily: 'var(--font-heading)'
                   }}
                 >
                   <span>WHO WE ARE</span>
@@ -266,17 +266,17 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
 
                 <h2
                   style={{
-                    fontSize: 'clamp(2.25rem, 4vw, 3.25rem)',
-                    color: '#4A3428',
+                    fontSize: 'clamp(2rem, 4vw, 3.25rem)',
+                    color: 'var(--color-charcoal)',
                     lineHeight: 1.15,
-                    fontWeight: 700,
+                    fontWeight: 600,
                     marginBottom: '2rem'
                   }}
                 >
                   Established with a clear ambition.
                 </h2>
 
-                <div style={{ fontSize: '1.1rem', color: '#626E7A', display: 'flex', flexDirection: 'column', gap: '1.5rem', lineHeight: 1.75 }}>
+                <div style={{ fontSize: '1.0625rem', color: 'var(--color-graphite)', display: 'flex', flexDirection: 'column', gap: '1.5rem', lineHeight: 1.75 }}>
                   <p>
                     Advithiya was established with a clear ambition: to create residential and commercial developments that bring together design, functionality, responsible development and dependable execution.
                   </p>
@@ -295,14 +295,14 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
         </section>
 
         {/* 03. LEADERSHIP */}
-        <section className="section-padding" style={{ backgroundColor: '#F8F9FA' }}>
+        <section className="section-padding" style={{ backgroundColor: 'var(--color-light-sand)' }}>
           <div className="container">
             <div style={{ maxWidth: '720px', margin: '0 auto 3.5rem auto', textAlign: 'center' }}>
               <span className="section-tag">Leadership</span>
-              <h2 style={{ fontSize: 'clamp(2rem, 3.5vw, 2.5rem)', color: '#4A3428', marginBottom: '0.75rem' }}>
+              <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3.25rem)', color: 'var(--color-charcoal)', marginBottom: '0.75rem' }}>
                 Experience that shapes every decision.
               </h2>
-              <p style={{ color: '#626E7A', fontSize: '1.1rem' }}>
+              <p style={{ color: 'var(--color-graphite)', fontSize: '1.0625rem' }}>
                 More than 30 years of leadership experience shaping developments from vision to delivery.
               </p>
             </div>
@@ -314,18 +314,18 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
                 style={{
                   display: 'grid',
                   gridTemplateColumns: 'minmax(380px, 460px) 1fr',
-                  backgroundColor: '#FFFFFF',
+                  backgroundColor: 'var(--color-white)',
                   borderRadius: '28px',
                   overflow: 'hidden',
-                  boxShadow: '0 16px 48px rgba(74, 52, 40, 0.08)',
-                  border: '1px solid rgba(74, 52, 40, 0.08)'
+                  boxShadow: '0 16px 48px rgba(32, 33, 34, 0.08)',
+                  border: '1px solid rgba(32, 33, 34, 0.08)'
                 }}
               >
                 {/* Image Container */}
                 <div
                   className="leader-image-wrapper"
                   style={{
-                    backgroundColor: '#F6EFE4',
+                    backgroundColor: 'var(--color-sand)',
                     position: 'relative',
                     minHeight: '480px'
                   }}
@@ -348,20 +348,20 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
                   <h3
                     style={{
                       fontSize: 'clamp(2rem, 3.5vw, 2.65rem)',
-                      color: '#4A3428',
-                      fontWeight: 700,
+                      color: 'var(--color-charcoal)',
+                      fontWeight: 600,
                       marginBottom: '0.35rem',
-                      fontFamily: "'Josefin Sans', sans-serif"
+                      fontFamily: 'var(--font-heading)'
                     }}
                   >
                     {editorialLeadershipData[0].name}
                   </h3>
 
-                  <p style={{ fontSize: '1.15rem', color: '#8A7563', fontWeight: 600, marginBottom: '1.5rem' }}>
+                  <p style={{ fontSize: '1.0625rem', color: 'var(--color-graphite)', fontWeight: 500, marginBottom: '1.5rem' }}>
                     {editorialLeadershipData[0].title}
                   </p>
 
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem', color: '#626E7A', fontSize: '1.02rem', lineHeight: 1.8 }}>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem', color: 'var(--color-graphite)', fontSize: '1.0625rem', lineHeight: 1.8 }}>
                     <p style={{ margin: 0 }}>
                       With over three decades of foundational experience across real estate procurement, project delivery and operations, Srinivas Raju brings deep industry knowledge and an unyielding focus on execution to Advithiya.
                     </p>
@@ -379,13 +379,13 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
         </section>
 
         {/* 05. OUR COMMITMENT */}
-        <section className="section-padding" style={{ backgroundColor: '#F8F9FA', borderTop: '1px solid rgba(74, 52, 40, 0.08)' }}>
+        <section className="section-padding" style={{ backgroundColor: 'var(--color-light-sand)', borderTop: '1px solid rgba(32, 33, 34, 0.08)' }}>
           <div className="container" style={{ maxWidth: '840px', textAlign: 'center' }}>
             <span className="section-tag">Our Commitment</span>
-            <h2 style={{ fontSize: 'clamp(2rem, 3.5vw, 2.5rem)', color: '#4A3428', marginBottom: '1rem' }}>
+            <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3.25rem)', color: 'var(--color-charcoal)', marginBottom: '1rem' }}>
               Designed with care. Developed responsibly.
             </h2>
-            <p style={{ fontSize: '1.15rem', color: '#626E7A', lineHeight: 1.75, marginBottom: '2.5rem' }}>
+            <p style={{ fontSize: '1.0625rem', color: 'var(--color-graphite)', lineHeight: 1.75, marginBottom: '2.5rem' }}>
               We aim to bring responsible practices and clear communication into the way we develop and engage with our customers.
             </p>
 
@@ -403,13 +403,13 @@ export const AboutPage = ({ setActivePage, onOpenSpeakModal }) => {
         </section>
 
         {/* 06. CLOSING */}
-        <section style={{ backgroundColor: '#4A3428', color: '#FFFFFF', padding: '5rem 0' }}>
+        <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '5rem 0' }}>
           <div className="container" style={{ maxWidth: '900px', textAlign: 'center' }}>
             <span className="section-tag">Explore Advithiya</span>
-            <h2 style={{ color: '#FFFFFF', fontSize: 'clamp(2rem, 4vw, 2.5rem)', marginBottom: '1rem' }}>
+            <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
               Crafting possibilities for better urban living.
             </h2>
-            <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.15rem', marginBottom: '2.5rem' }}>
+            <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.0625rem', marginBottom: '2.5rem' }}>
               Explore the developments taking shape with Advithiya.
             </p>
 

@@ -61,9 +61,9 @@ export const initialData = {
       pricing: "Pricing on request (Launching Soon)",
       pricingNote: "Verified project facts, approvals, and pricing basis will be published upon launch.",
       amenities: [
-        { title: "Considered Privacy", desc: "Designed around acoustic separation, low resident density, and peaceful living." },
-        { title: "Everyday Intelligence", desc: "Thoughtful space planning, natural daylight channeling, and cross-ventilation." },
-        { title: "Quality Handover", desc: "Rigorous construction checkpoints and transparent documentation from ground up." }
+        { title: "Considered privacy", desc: "Designed around acoustic separation, low resident density, and peaceful living." },
+        { title: "Everyday intelligence", desc: "Thoughtful space planning, natural daylight channeling, and cross-ventilation." },
+        { title: "Quality handover", desc: "Rigorous construction checkpoints and transparent documentation from ground up." }
       ],
       specifications: [
         { category: "Structure", detail: "RCC framed structure built to verified seismic standards and quality review checkpoints." },
@@ -73,7 +73,7 @@ export const initialData = {
       ],
       faqs: [
         {
-          category: "Facilities & Amenities",
+          category: "Facilities & amenities",
           items: [
             { q: "What facilities are provided at Prosperity?", a: "Advithiya Codename Prosperity provides covered parking, elevator access, low-density living with only 16 homes across 4 levels, and landscaped building frontage." },
             { q: "How is privacy maintained in the community?", a: "Considered Privacy: Designed around acoustic separation, low resident density, and peaceful everyday living." },
@@ -83,7 +83,7 @@ export const initialData = {
           ]
         },
         {
-          category: "Materials & Specifications",
+          category: "Materials & specifications",
           items: [
             { q: "What type of structure is used at Prosperity?", a: "RCC framed structure built to verified seismic standards and quality review checkpoints." },
             { q: "What flooring and finishes are provided?", a: "Carefully curated premium materials with attention to long-term durability and aesthetic refinement." },
@@ -95,7 +95,7 @@ export const initialData = {
       constructionLogs: [
         {
           date: "Q3 2026",
-          milestone: "Project Planning & Internal Verification",
+          milestone: "Project planning & internal verification",
           description: "Micro-climate site analysis, structural engineering reviews, and RERA documentation completed.",
           image: img("hero image.webp")
         }
@@ -154,7 +154,7 @@ export const initialData = {
       pricingNote: "Successfully completed and handed over to 8 Families.",
       faqs: [
         {
-          category: "Facilities & Amenities",
+          category: "Facilities & amenities",
           items: [
             { q: "What facilities are provided at Urban Chalet?", a: "Urban Chalet provides covered parking, elevator access, common areas and landscaped areas along the building frontage. The project is planned as a limited community of 8 Families across two towers." },
             { q: "How many parking spaces are provided for each apartment?", a: "Each apartment is provided with two parking spaces. The project specifications identify these as covered stack car parking." },
@@ -166,7 +166,7 @@ export const initialData = {
           ]
         },
         {
-          category: "Materials & Specifications",
+          category: "Materials & specifications",
           items: [
             { q: "What type of structure is used at Urban Chalet?", a: "The project uses an RCC frame structure with solid concrete block walls of 150 mm / 100 mm thickness." },
             { q: "What flooring is provided?", a: "Main flooring and toilet flooring are specified as 600 × 1200 × 9 mm vitrified tiles." },
@@ -190,7 +190,7 @@ export const initialData = {
       constructionLogs: [
         {
           date: "Completed & Delivered",
-          milestone: "Handover to 8 Families",
+          milestone: "Handover to 8 families",
           description: "All residences completed and handed over in Hebbal Kempapura, Bengaluru.",
           image: urbanChaletAsset("UC_hero image.webp")
         }
@@ -346,17 +346,17 @@ Advithiya provides transparent documentation and respectful guidance at every st
   ],
   qualityPillars: [
     {
-      title: "Design Reviews",
+      title: "Design reviews",
       summary: "Spaces considered around how people live.",
       detail: "Thorough planning and architectural evaluation before construction begins to ensure optimal light, ventilation, and space utilization."
     },
     {
-      title: "Construction Controls",
+      title: "Construction controls",
       summary: "Attention to detail throughout the build phase.",
       detail: "On-site quality monitoring, structural integrity audits, and rigorous engineering checkpoints at every milestone."
     },
     {
-      title: "Material Selection",
+      title: "Material selection",
       summary: "Considered choices around resources and materials.",
       detail: "Selecting proven, high-grade materials that guarantee structural longevity, safety, and aesthetic timelessness."
     },
@@ -366,14 +366,14 @@ Advithiya provides transparent documentation and respectful guidance at every st
       detail: "Adhering to strict safety protocols, structural codes, and site welfare practices."
     },
     {
-      title: "Handover Quality",
+      title: "Handover quality",
       summary: "Precision checks before handing over keys.",
       detail: "Detailed pre-handover snagging and documentation review to ensure homes are delivered to committed standards."
     }
   ],
   standardsPillars: [
     {
-      title: "Thoughtful Design",
+      title: "Thoughtful design",
       desc: "Spaces considered around how people live."
     },
     {
@@ -381,7 +381,7 @@ Advithiya provides transparent documentation and respectful guidance at every st
       desc: "Attention to detail from planning through delivery."
     },
     {
-      title: "Responsible Development",
+      title: "Responsible development",
       desc: "Considered choices around resources, materials and long-term community well-being."
     },
     {
@@ -413,23 +413,23 @@ Advithiya provides transparent documentation and respectful guidance at every st
   ],
   visibleStandards: [
     {
-      title: "Verified Project Facts",
+      title: "Verified project facts",
       desc: "Key information with relevant dates and revisions."
     },
     {
-      title: "Approvals & Documentation",
+      title: "Approvals & documentation",
       desc: "Applicable RERA registration and approval information."
     },
     {
-      title: "Construction Updates",
+      title: "Construction updates",
       desc: "Dated photographs, videos and milestone updates."
     },
     {
-      title: "Current Pricing Information",
+      title: "Current pricing information",
       desc: "Price basis, applicable charges and validity information where published."
     },
     {
-      title: "Customer Support",
+      title: "Customer support",
       desc: "Clear contact routes and escalation channels."
     }
   ]

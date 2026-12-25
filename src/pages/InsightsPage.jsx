@@ -8,18 +8,18 @@ import { assetPath } from '../utils/assetPath';
 const InsightsFaqItem = ({ q, a }) => {
   const [isOpen, setIsOpen] = React.useState(false);
   return (
-    <div style={{ borderBottom: '1px solid rgba(74, 52, 40, 0.1)', padding: '1.25rem 0' }}>
+    <div style={{ borderBottom: '1px solid rgba(32, 33, 34, 0.1)', padding: '1.25rem 0' }}>
       <div
         onClick={() => setIsOpen(!isOpen)}
         style={{
           display: 'flex', justifyContent: 'space-between', alignItems: 'center',
           width: '100%', cursor: 'pointer',
-          color: '#4A3428', fontSize: '1.05rem', fontWeight: 600,
-          fontFamily: "'Josefin Sans', sans-serif", userSelect: 'none'
+          color: 'var(--color-charcoal)', fontSize: '1.0625rem', fontWeight: 600,
+          fontFamily: 'var(--font-heading)', userSelect: 'none'
         }}
       >
         <span style={{ paddingRight: '1rem', flex: 1 }}>{q}</span>
-        <span style={{ fontSize: '1.5rem', color: '#A6462A', lineHeight: 1, width: '24px', textAlign: 'center' }}>
+        <span style={{ fontSize: '1.5rem', color: 'var(--color-deep-terracotta)', lineHeight: 1, width: '24px', textAlign: 'center' }}>
           {isOpen ? '−' : '+'}
         </span>
       </div>
@@ -32,7 +32,7 @@ const InsightsFaqItem = ({ q, a }) => {
             transition={{ duration: 0.3, ease: 'easeInOut' }}
             style={{ overflow: 'hidden' }}
           >
-            <p style={{ margin: '1rem 0 0 0', color: '#626E7A', fontSize: '0.95rem', lineHeight: 1.6 }}>
+            <p style={{ margin: '1rem 0 0 0', color: 'var(--color-graphite)', fontSize: '0.95rem', lineHeight: 1.6 }}>
               {a}
             </p>
           </motion.div>
@@ -45,20 +45,20 @@ const InsightsFaqItem = ({ q, a }) => {
 const InsightsFaqSection = ({ category, items }) => {
   const [isOpen, setIsOpen] = React.useState(false);
   return (
-    <div style={{ borderRadius: '8px', overflow: 'hidden', border: '1px solid rgba(74, 52, 40, 0.15)' }}>
+    <div style={{ borderRadius: '8px', overflow: 'hidden', border: '1px solid rgba(32, 33, 34, 0.15)' }}>
       <div
         onClick={() => setIsOpen(!isOpen)}
         style={{
           display: 'flex', justifyContent: 'space-between', alignItems: 'center',
           padding: '1.25rem 1.5rem', cursor: 'pointer', userSelect: 'none',
-          backgroundColor: isOpen ? '#4A3428' : '#FFFFFF',
+          backgroundColor: isOpen ? 'var(--color-charcoal)' : 'var(--color-white)',
           transition: 'background-color 0.25s ease'
         }}
       >
-        <h3 style={{ margin: 0, fontSize: '1.2rem', fontWeight: 600, color: isOpen ? '#FFFFFF' : '#4A3428', fontFamily: "'Josefin Sans', sans-serif" }}>
+        <h3 style={{ margin: 0, fontSize: '1.2rem', fontWeight: 600, color: isOpen ? 'var(--color-white)' : 'var(--color-charcoal)', fontFamily: 'var(--font-heading)' }}>
           {category}
         </h3>
-        <span style={{ fontSize: '1.5rem', color: isOpen ? '#EBE4DD' : '#A6462A', lineHeight: 1, width: '24px', textAlign: 'center' }}>
+        <span style={{ fontSize: '1.5rem', color: isOpen ? 'var(--color-sand)' : 'var(--color-deep-terracotta)', lineHeight: 1, width: '24px', textAlign: 'center' }}>
           {isOpen ? '−' : '+'}
         </span>
       </div>
@@ -69,7 +69,7 @@ const InsightsFaqSection = ({ category, items }) => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.35, ease: 'easeInOut' }}
-            style={{ overflow: 'hidden', backgroundColor: '#FFFFFF', padding: '0 1.5rem' }}
+            style={{ overflow: 'hidden', backgroundColor: 'var(--color-white)', padding: '0 1.5rem' }}
           >
             {items.map((item, i) => (
               <InsightsFaqItem key={i} q={item.q} a={item.a} />
@@ -85,7 +85,7 @@ const InsightsFaqSection = ({ category, items }) => {
 const renderInlineFormatting = (text) =>
   text.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
     part.startsWith('**') && part.endsWith('**') ? (
-      <strong key={index} style={{ color: '#4A3428', fontWeight: 600 }}>
+      <strong key={index} style={{ color: 'var(--color-charcoal)', fontWeight: 500 }}>
         {part.slice(2, -2)}
       </strong>
     ) : (
@@ -138,17 +138,17 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
   if (activeArticle) {
     return (
       <div className="insights-detail-page animate-fade-in" style={{ paddingTop: '5.5rem' }}>
-        <section style={{ backgroundColor: '#4A3428', color: '#FFFFFF', padding: '4.5rem 0 3.5rem 0' }}>
+        <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '4.5rem 0 3.5rem 0' }}>
           <div className="container">
             <button
               onClick={() => onSelectArticle(null)}
               style={{
                 background: 'rgba(255, 255, 255, 0.12)',
                 border: 'none',
-                color: '#FFFFFF',
+                color: 'var(--color-white)',
                 padding: '0.5rem 1rem',
                 borderRadius: '4px',
-                fontFamily: "'Poppins', sans-serif",
+                fontFamily: 'var(--font-body)',
                 fontSize: '0.85rem',
                 cursor: 'pointer',
                 display: 'inline-flex',
@@ -161,11 +161,11 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
               <span>Back to All Insights</span>
             </button>
 
-            <div style={{ fontSize: '0.85rem', color: '#A6462A', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '0.75rem' }}>
+            <div style={{ fontSize: '0.8125rem', color: 'var(--color-sand)', fontWeight: 600, fontFamily: 'var(--font-heading)', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '0.75rem' }}>
               {activeArticle.category} • {activeArticle.readTime}
             </div>
 
-            <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1.25rem', lineHeight: 1.15 }}>
+            <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1.25rem', lineHeight: 1.15 }}>
               {activeArticle.title}
             </h1>
 
@@ -176,13 +176,13 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
                 style={{
                   background: 'none',
                   border: 'none',
-                  color: '#A6462A',
+                  color: 'var(--color-sand)',
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.35rem',
                   fontSize: '0.85rem',
-                  fontWeight: 600
+                  fontWeight: 500
                 }}
               >
                 <Share2 size={16} />
@@ -192,12 +192,12 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
           </div>
         </section>
 
-        <section className="section-padding" style={{ backgroundColor: '#FFFFFF' }}>
+        <section className="section-padding" style={{ backgroundColor: 'var(--color-white)' }}>
           <div className="container">
             <div
               style={{
-                fontSize: '1.15rem',
-                color: '#626E7A',
+                fontSize: '1.0625rem',
+                color: 'var(--color-graphite)',
                 lineHeight: 1.85,
                 whiteSpace: 'normal'
               }}
@@ -205,7 +205,7 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
               <ArticleBody content={activeArticle.content} />
             </div>
 
-            <div style={{ marginTop: '4rem', paddingTop: '2.5rem', borderTop: '1px solid rgba(74, 52, 40, 0.1)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
+            <div style={{ marginTop: '4rem', paddingTop: '2.5rem', borderTop: '1px solid rgba(32, 33, 34, 0.1)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
               <button
                 className="btn btn-outline-dark"
                 onClick={() => onSelectArticle(null)}
@@ -231,13 +231,13 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
   return (
     <div className="insights-page animate-fade-in" style={{ paddingTop: '5rem' }}>
       {/* 01. HERO */}
-      <section
+      <section className="on-dark"
         style={{
           position: 'relative',
           paddingTop: '6rem',
           paddingBottom: '6rem',
-          backgroundColor: '#4A3428',
-          color: '#FFFFFF',
+          backgroundColor: 'var(--color-charcoal)',
+          color: 'var(--color-white)',
           overflow: 'hidden'
         }}
       >
@@ -261,29 +261,29 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
 
         <div className="container" style={{ maxWidth: '880px', textAlign: 'center', position: 'relative', zIndex: 1 }}>
           <span className="section-tag section-tag-glass">Insights</span>
-          <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(2.5rem, 5vw, 4.25rem)', marginBottom: '1.25rem' }}>
+          <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(2.5rem, 5.5vw, 4.5rem)', marginBottom: '1.25rem' }}>
             Ideas for better decisions.
           </h1>
-          <p style={{ fontSize: '1.2rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 300, lineHeight: 1.6 }}>
+          <p style={{ fontSize: '1.2rem', color: 'rgba(255, 255, 255, 0.88)', fontWeight: 400, lineHeight: 1.6 }}>
             Perspectives on real estate, homebuying, design, locations and responsible development.
           </p>
         </div>
       </section>
 
       {/* 02. FEATURED ARTICLES */}
-      <section className="section-padding" style={{ backgroundColor: '#FFFFFF' }}>
+      <section className="section-padding" style={{ backgroundColor: 'var(--color-white)' }}>
         <div className="container">
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(340px, 100%), 1fr))', gap: '2.5rem' }}>
             {articles.map((art) => (
               <motion.div
                 key={art.id}
-                whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(74, 52, 40, 0.1)' }}
+                whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(32, 33, 34, 0.1)' }}
                 transition={{ duration: 0.3 }}
                 style={{
-                  backgroundColor: '#F8F9FA',
+                  backgroundColor: 'var(--color-light-sand)',
                   borderRadius: '8px',
                   padding: '2.5rem',
-                  border: '1px solid rgba(74, 52, 40, 0.08)',
+                  border: '1px solid rgba(32, 33, 34, 0.08)',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',
@@ -295,22 +295,22 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
                 }}
               >
                 <div>
-                  <div style={{ fontSize: '0.85rem', color: '#A6462A', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '0.75rem' }}>
+                  <div style={{ fontSize: '0.8125rem', color: 'var(--color-deep-terracotta)', fontWeight: 600, fontFamily: 'var(--font-heading)', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '0.75rem' }}>
                     {art.category} • {art.readTime}
                   </div>
 
-                  <h2 style={{ fontSize: '1.45rem', color: '#4A3428', lineHeight: 1.35, marginBottom: '1rem' }}>
+                  <h2 style={{ fontSize: '1.45rem', color: 'var(--color-charcoal)', lineHeight: 1.35, marginBottom: '1rem' }}>
                     {art.title}
                   </h2>
 
-                  <p style={{ fontSize: '0.95rem', color: '#626E7A', lineHeight: 1.65, marginBottom: '2rem' }}>
+                  <p style={{ fontSize: '0.95rem', color: 'var(--color-graphite)', lineHeight: 1.65, marginBottom: '2rem' }}>
                     {art.excerpt}
                   </p>
                 </div>
 
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#4A3428', fontWeight: 600, fontSize: '0.95rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--color-charcoal)', fontWeight: 500, fontSize: '0.95rem' }}>
                   <span>Read Article</span>
-                  <ArrowRight size={16} style={{ color: '#A6462A' }} />
+                  <ArrowRight size={16} style={{ color: 'var(--color-deep-terracotta)' }} />
                 </div>
               </motion.div>
             ))}
@@ -319,10 +319,10 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
       </section>
 
       {/* 03. FAQ */}
-      <section className="section-padding" style={{ backgroundColor: '#F6EFE4' }}>
+      <section className="section-padding" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container" style={{ maxWidth: '800px', margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-            <h2>Frequently Asked Questions</h2>
+            <h2>Frequently asked questions</h2>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -337,7 +337,7 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
                 ]
               },
               {
-                category: 'RERA & Documentation',
+                category: 'RERA & documentation',
                 items: [
                   { q: "How can I verify a residential project's RERA registration in Karnataka?", a: "A buyer can verify the project's registration details through the official Karnataka RERA records. The project name, promoter details, registration number, approved information and project status should be checked against the information provided by the developer." },
                   { q: 'Why is RERA registration important when buying a home?', a: "RERA registration provides buyers with access to important project and promoter information and establishes a regulatory framework for applicable residential projects. Buyers should still review the project's specific approvals, disclosures and contractual documents before making a purchase." },
@@ -345,14 +345,14 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
                 ]
               },
               {
-                category: 'Understanding Property Areas',
+                category: 'Understanding property areas',
                 items: [
                   { q: 'What is the difference between carpet area, built-up area and saleable area?', a: "Carpet area generally refers to the usable floor area within the apartment, subject to the applicable regulatory definition. Built-up area typically includes the carpet area along with certain areas such as internal and external walls. Saleable or super built-up area may include a proportionate share of common areas. Buyers should always check the exact area basis stated in the project's documents." },
                   { q: 'Why does the area basis matter when comparing apartments?', a: 'Two homes with the same quoted size may offer different usable spaces depending on how the area has been calculated. Comparing apartments on a consistent area basis helps buyers understand what they are actually purchasing and make a more meaningful price comparison.' },
                 ]
               },
               {
-                category: 'Evaluating a Project',
+                category: 'Evaluating a project',
                 items: [
                   { q: 'What makes a low-density or boutique apartment community different?', a: "A low-density development typically has fewer homes sharing the project's common spaces and facilities. This can influence factors such as the number of residents, circulation, shared-space usage and the overall character of the community. Buyers should evaluate the actual plans and resident-to-space relationship rather than relying only on the term 'boutique.'" },
                   { q: 'How should I evaluate the quality of a residential project?', a: "Look beyond finishes and visual presentation. Review the structural system, materials and specifications, construction controls, quality checks, common areas, documentation and the developer's approach to handover and after-sales support." },
@@ -366,13 +366,13 @@ export const InsightsPage = ({ activeArticle, onSelectArticle, onOpenSpeakModal 
       </section>
 
 
-      <section style={{ backgroundColor: '#4A3428', color: '#FFFFFF', padding: '5rem 0' }}>
+      <section className="on-dark" style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', padding: '5rem 0' }}>
         <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
           <span className="section-tag">Direct Dialogue</span>
-          <h2 style={{ color: '#FFFFFF', fontSize: 'clamp(2.25rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
+          <h2 style={{ color: 'var(--color-white)', fontSize: 'clamp(2rem, 4vw, 3.25rem)', marginBottom: '1rem' }}>
             Have a question we haven't answered?
           </h2>
-          <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.15rem', lineHeight: 1.7, marginBottom: '2.5rem' }}>
+          <p style={{ color: 'rgba(255, 255, 255, 0.85)', fontSize: '1.0625rem', lineHeight: 1.7, marginBottom: '2.5rem' }}>
             Speak with the Advithiya team for information about our projects, plans and documentation.
           </p>
 

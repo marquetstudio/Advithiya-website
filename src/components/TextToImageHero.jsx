@@ -25,10 +25,10 @@ export const TextToImageHero = ({
         minHeight: '100svh',
         display: 'flex',
         alignItems: 'center',
-        backgroundColor: '#F6EFE4',
-        color: '#4A3428',
+        backgroundColor: 'var(--color-sand)',
+        color: 'var(--color-charcoal)',
         overflow: 'hidden',
-        paddingTop: '6rem'
+        paddingTop: '7rem'
       }}
     >
       {/* 1. CINEMATIC BACKGROUND IMAGE WITH SCROLL PARALLAX */}
@@ -59,7 +59,7 @@ export const TextToImageHero = ({
           left: 0,
           right: 0,
           bottom: 0,
-          background: 'linear-gradient(180deg, rgba(246, 239, 228, 0.95) 0%, rgba(246, 239, 228, 0.20) 50%, rgba(246, 239, 228, 1) 100%)',
+          background: 'linear-gradient(180deg, rgba(241, 232, 220, 0.95) 0%, rgba(241, 232, 220, 0.20) 50%, rgba(241, 232, 220, 1) 100%)',
           zIndex: 1
         }}
       />
@@ -78,35 +78,21 @@ export const TextToImageHero = ({
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
         >
-          {/* GIANT ARCHITECTURAL IMAGE-MASKED BRAND WORDMARK */}
-          <div className="home-hero-title-group" style={{ position: 'relative', margin: '0.5rem 0 1.5rem 0' }}>
-            <h1
-              className="home-hero-wordmark"
-              style={{
-                color: 'transparent',
-                backgroundImage: `linear-gradient(135deg, rgba(74, 52, 40, 0.72) 0%, rgba(49, 33, 25, 0.55) 50%, rgba(166, 70, 42, 0.68) 100%), url("${assetPath('images/hero image.webp')}")`,
-                backgroundBlendMode: 'multiply',
-                backgroundSize: 'cover',
-                backgroundPosition: 'center 40%',
-                WebkitBackgroundClip: 'text',
-                backgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                WebkitTextStroke: '1px rgba(74, 52, 40, 0.4)',
-                fontSize: 'clamp(3.5rem, 7.5vw, 6.25rem)',
-                lineHeight: 1.02,
-                fontWeight: 800,
-                letterSpacing: '0.04em',
-                textTransform: 'uppercase',
-                margin: 0,
-                filter: 'drop-shadow(0 4px 12px rgba(74, 52, 40, 0.22))'
-              }}
-            >
-              ADVITHIYA
+          {/* BRAND WORDMARK (official artwork, never restyled) */}
+          <div className="home-hero-title-group" style={{ position: 'relative', margin: '0.5rem 0 1.75rem 0' }}>
+            <h1 style={{ margin: 0, lineHeight: 0 }}>
+              <img
+                className="home-hero-wordmark"
+                src={assetPath('images/brand/advithiya-wordmark.svg')}
+                alt="Advithiya"
+                width="1033"
+                height="149"
+              />
             </h1>
             <h2
               className="home-hero-heading"
               style={{
-                color: '#4A3428',
+                color: 'var(--color-charcoal)',
                 fontSize: 'clamp(2.5rem, 4.6vw, 3.85rem)',
                 lineHeight: 1.12,
                 marginTop: '0.35rem',
@@ -114,7 +100,7 @@ export const TextToImageHero = ({
               }}
             >
               Thoughtfully built. <br />
-              <span style={{ color: '#A6462A' }}>Transparently delivered.</span>
+              <span style={{ color: 'var(--color-terracotta)' }}>Transparently delivered.</span>
             </h2>
           </div>
 
@@ -122,7 +108,7 @@ export const TextToImageHero = ({
             className="home-hero-copy"
             style={{
               fontSize: 'clamp(1.1rem, 1.6vw, 1.25rem)',
-              color: '#7A6355',
+              color: 'var(--color-graphite)',
               marginBottom: '2.25rem',
               maxWidth: '720px',
               fontWeight: 400,
@@ -138,9 +124,9 @@ export const TextToImageHero = ({
               whileTap={{ scale: 0.97 }}
               className="btn"
               style={{
-                backgroundColor: '#A6462A',
-                color: '#FFFFFF',
-                border: '1px solid #A6462A',
+                backgroundColor: 'var(--color-deep-terracotta)',
+                color: 'var(--color-white)',
+                border: '1px solid var(--color-deep-terracotta)',
                 fontSize: '1.05rem',
                 padding: '0.95rem 2rem'
               }}
@@ -159,8 +145,8 @@ export const TextToImageHero = ({
               className="btn"
               style={{
                 backgroundColor: 'transparent',
-                color: '#4A3428',
-                border: '1.5px solid #4A3428',
+                color: 'var(--color-charcoal)',
+                border: '1.5px solid var(--color-charcoal)',
                 fontSize: '1.05rem',
                 padding: '0.95rem 2rem'
               }}

@@ -81,21 +81,21 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
           width: '100%',
           maxWidth: '900px',
           maxHeight: '90vh',
-          backgroundColor: '#4A3428',
-          color: '#FFFFFF',
+          backgroundColor: 'var(--color-charcoal)',
+          color: 'var(--color-white)',
           borderRadius: '12px',
           display: 'flex',
           flexDirection: 'column',
           boxShadow: '0 25px 60px rgba(0,0,0,0.5)',
           overflow: 'hidden',
-          border: '1px solid rgba(166, 70, 42, 0.3)'
+          border: '1px solid rgba(187, 53, 25, 0.3)'
         }}
       >
         {/* CMS Header */}
         <div
           style={{
             padding: '1.25rem 2rem',
-            backgroundColor: '#312119',
+            backgroundColor: 'var(--color-charcoal)',
             borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
             display: 'flex',
             alignItems: 'center',
@@ -103,9 +103,9 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-            <SlidersHorizontal size={22} style={{ color: '#A6462A' }} />
+            <SlidersHorizontal size={22} style={{ color: 'var(--color-sand)' }} />
             <div>
-              <h3 style={{ color: '#FFFFFF', fontSize: '1.25rem' }}>Advithiya CMS Studio</h3>
+              <h3 style={{ color: 'var(--color-white)', fontSize: '1.25rem' }}>Advithiya CMS Studio</h3>
               <p style={{ fontSize: '0.75rem', color: 'rgba(255,255,255,0.6)', margin: 0 }}>
                 Live Content Management & Real-time State Updates
               </p>
@@ -140,7 +140,7 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
               style={{
                 background: 'rgba(255,255,255,0.1)',
                 border: 'none',
-                color: '#FFFFFF',
+                color: 'var(--color-white)',
                 borderRadius: '50%',
                 width: '32px',
                 height: '32px',
@@ -156,7 +156,7 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
         </div>
 
         {/* Navigation Tabs */}
-        <div style={{ display: 'flex', borderBottom: '1px solid rgba(255,255,255,0.1)', backgroundColor: '#4A3428' }}>
+        <div style={{ display: 'flex', borderBottom: '1px solid rgba(255,255,255,0.1)', backgroundColor: 'var(--color-charcoal)' }}>
           {[
             { id: 'projects', label: 'Manage Projects' },
             { id: 'logs', label: 'Construction Logs' },
@@ -168,13 +168,13 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
               onClick={() => setActiveTab(tab.id)}
               style={{
                 padding: '0.9rem 1.5rem',
-                background: activeTab === tab.id ? '#563D2F' : 'transparent',
+                background: activeTab === tab.id ? 'var(--color-graphite)' : 'transparent',
                 border: 'none',
-                borderBottom: activeTab === tab.id ? '2px solid #A6462A' : '2px solid transparent',
-                color: activeTab === tab.id ? '#A6462A' : 'rgba(255,255,255,0.7)',
-                fontFamily: "'Poppins', sans-serif",
+                borderBottom: activeTab === tab.id ? '2px solid var(--color-terracotta)' : '2px solid transparent',
+                color: activeTab === tab.id ? 'var(--color-sand)' : 'rgba(255,255,255,0.7)',
+                fontFamily: 'var(--font-body)',
                 fontSize: '0.85rem',
-                fontWeight: activeTab === tab.id ? 600 : 400,
+                fontWeight: activeTab === tab.id ? 500 : 400,
                 cursor: 'pointer'
               }}
             >
@@ -188,7 +188,7 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
           {/* TAB 1: PROJECTS MANAGEMENT */}
           {activeTab === 'projects' && (
             <div>
-              <h4 style={{ color: '#FFFFFF', marginBottom: '1.25rem' }}>Project Portfolio Management</h4>
+              <h4 style={{ color: 'var(--color-white)', marginBottom: '1.25rem' }}>Project Portfolio Management</h4>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
                 {projects.map((proj) => (
                   <div
@@ -201,47 +201,47 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
                     }}
                   >
                     <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
-                      <h4 style={{ color: '#A6462A' }}>{proj.name} ({proj.type})</h4>
+                      <h4 style={{ color: 'var(--color-sand)' }}>{proj.name} ({proj.type})</h4>
                       <span className={`status-badge ${proj.statusBadgeStyle}`}>{proj.status}</span>
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                       <div className="form-group">
-                        <label className="form-label" style={{ color: '#FFF' }}>Status Text</label>
+                        <label className="form-label" style={{ color: 'var(--color-white)' }}>Status Text</label>
                         <input
                           type="text"
                           className="form-input"
-                          style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                          style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                           value={proj.status}
                           onChange={(e) => handleProjectUpdate(proj.id, { status: e.target.value })}
                         />
                       </div>
                       <div className="form-group">
-                        <label className="form-label" style={{ color: '#FFF' }}>Pricing Info</label>
+                        <label className="form-label" style={{ color: 'var(--color-white)' }}>Pricing Info</label>
                         <input
                           type="text"
                           className="form-input"
-                          style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                          style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                           value={proj.pricing}
                           onChange={(e) => handleProjectUpdate(proj.id, { pricing: e.target.value })}
                         />
                       </div>
                       <div className="form-group">
-                        <label className="form-label" style={{ color: '#FFF' }}>RERA Registration No.</label>
+                        <label className="form-label" style={{ color: 'var(--color-white)' }}>RERA Registration No.</label>
                         <input
                           type="text"
                           className="form-input"
-                          style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                          style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                           value={proj.reraNo}
                           onChange={(e) => handleProjectUpdate(proj.id, { reraNo: e.target.value })}
                         />
                       </div>
                       <div className="form-group">
-                        <label className="form-label" style={{ color: '#FFF' }}>Location</label>
+                        <label className="form-label" style={{ color: 'var(--color-white)' }}>Location</label>
                         <input
                           type="text"
                           className="form-input"
-                          style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                          style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                           value={proj.location}
                           onChange={(e) => handleProjectUpdate(proj.id, { location: e.target.value })}
                         />
@@ -256,19 +256,19 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
           {/* TAB 2: CONSTRUCTION PROGRESS LOGS */}
           {activeTab === 'logs' && (
             <div>
-              <h4 style={{ color: '#FFFFFF', marginBottom: '0.5rem' }}>Post Construction Progress Update</h4>
+              <h4 style={{ color: 'var(--color-white)', marginBottom: '0.5rem' }}>Post Construction Progress Update</h4>
               <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.85rem', marginBottom: '1.5rem' }}>
                 Add dated physical progress entries for project microsites.
               </p>
 
               <form onSubmit={handleAddLogSubmit}>
                 <div className="form-group">
-                  <label className="form-label" style={{ color: '#FFF' }}>Target Project</label>
+                  <label className="form-label" style={{ color: 'var(--color-white)' }}>Target Project</label>
                   <select
                     className="form-select"
                     value={selectedProjectId}
                     onChange={(e) => setSelectedProjectId(e.target.value)}
-                    style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                    style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                   >
                     {projects.map((p) => (
                       <option key={p.id} value={p.id}>{p.name}</option>
@@ -278,23 +278,23 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
 
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                   <div className="form-group">
-                    <label className="form-label" style={{ color: '#FFF' }}>Month & Year</label>
+                    <label className="form-label" style={{ color: 'var(--color-white)' }}>Month & Year</label>
                     <input
                       type="text"
                       required
                       className="form-input"
-                      style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                      style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                       value={newLog.date}
                       onChange={(e) => setNewLog({ ...newLog, date: e.target.value })}
                     />
                   </div>
                   <div className="form-group">
-                    <label className="form-label" style={{ color: '#FFF' }}>Milestone Title</label>
+                    <label className="form-label" style={{ color: 'var(--color-white)' }}>Milestone Title</label>
                     <input
                       type="text"
                       required
                       className="form-input"
-                      style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                      style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                       value={newLog.milestone}
                       onChange={(e) => setNewLog({ ...newLog, milestone: e.target.value })}
                     />
@@ -302,12 +302,12 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
                 </div>
 
                 <div className="form-group">
-                  <label className="form-label" style={{ color: '#FFF' }}>Description of Progress</label>
+                  <label className="form-label" style={{ color: 'var(--color-white)' }}>Description of Progress</label>
                   <textarea
                     rows={3}
                     required
                     className="form-textarea"
-                    style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                    style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                     value={newLog.description}
                     onChange={(e) => setNewLog({ ...newLog, description: e.target.value })}
                   />
@@ -324,19 +324,19 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
           {/* TAB 3: PUBLISH INSIGHT ARTICLE */}
           {activeTab === 'articles' && (
             <div>
-              <h4 style={{ color: '#FFFFFF', marginBottom: '0.5rem' }}>Publish New Article to Insights Blog</h4>
+              <h4 style={{ color: 'var(--color-white)', marginBottom: '0.5rem' }}>Publish New Article to Insights Blog</h4>
               <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.85rem', marginBottom: '1.5rem' }}>
                 Add educational content regarding RERA, legal checks, or architecture.
               </p>
 
               <form onSubmit={handleAddArticleSubmit}>
                 <div className="form-group">
-                  <label className="form-label" style={{ color: '#FFF' }}>Article Title *</label>
+                  <label className="form-label" style={{ color: 'var(--color-white)' }}>Article Title *</label>
                   <input
                     type="text"
                     required
                     className="form-input"
-                    style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                    style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                     placeholder="e.g. Understanding Soil Testing & Structural Safety in Bangalore"
                     value={newArticle.title}
                     onChange={(e) => setNewArticle({ ...newArticle, title: e.target.value })}
@@ -345,12 +345,12 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
 
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                   <div className="form-group">
-                    <label className="form-label" style={{ color: '#FFF' }}>Category</label>
+                    <label className="form-label" style={{ color: 'var(--color-white)' }}>Category</label>
                     <select
                       className="form-select"
                       value={newArticle.category}
                       onChange={(e) => setNewArticle({ ...newArticle, category: e.target.value })}
-                      style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                      style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                     >
                       <option>Transparency</option>
                       <option>Buyers Guide</option>
@@ -359,11 +359,11 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
                     </select>
                   </div>
                   <div className="form-group">
-                    <label className="form-label" style={{ color: '#FFF' }}>Estimated Read Time</label>
+                    <label className="form-label" style={{ color: 'var(--color-white)' }}>Estimated Read Time</label>
                     <input
                       type="text"
                       className="form-input"
-                      style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                      style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                       value={newArticle.readTime}
                       onChange={(e) => setNewArticle({ ...newArticle, readTime: e.target.value })}
                     />
@@ -371,12 +371,12 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
                 </div>
 
                 <div className="form-group">
-                  <label className="form-label" style={{ color: '#FFF' }}>Short Excerpt (2 lines)</label>
+                  <label className="form-label" style={{ color: 'var(--color-white)' }}>Short Excerpt (2 lines)</label>
                   <input
                     type="text"
                     required
                     className="form-input"
-                    style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                    style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                     placeholder="Brief summary for article cards..."
                     value={newArticle.excerpt}
                     onChange={(e) => setNewArticle({ ...newArticle, excerpt: e.target.value })}
@@ -384,12 +384,12 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
                 </div>
 
                 <div className="form-group">
-                  <label className="form-label" style={{ color: '#FFF' }}>Full Article Body</label>
+                  <label className="form-label" style={{ color: 'var(--color-white)' }}>Full Article Body</label>
                   <textarea
                     rows={5}
                     required
                     className="form-textarea"
-                    style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                    style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                     placeholder="Write article markdown or plain text content..."
                     value={newArticle.content}
                     onChange={(e) => setNewArticle({ ...newArticle, content: e.target.value })}
@@ -407,25 +407,25 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
           {/* TAB 4: CORPORATE OFFICE */}
           {activeTab === 'company' && (
             <div>
-              <h4 style={{ color: '#FFFFFF', marginBottom: '1.25rem' }}>Edit Corporate Office Details</h4>
+              <h4 style={{ color: 'var(--color-white)', marginBottom: '1.25rem' }}>Edit Corporate Office Details</h4>
               <form onSubmit={handleCompanySave}>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                   <div className="form-group">
-                    <label className="form-label" style={{ color: '#FFF' }}>Primary Phone</label>
+                    <label className="form-label" style={{ color: 'var(--color-white)' }}>Primary Phone</label>
                     <input
                       type="text"
                       className="form-input"
-                      style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                      style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                       value={companyForm.phone}
                       onChange={(e) => setCompanyForm({ ...companyForm, phone: e.target.value })}
                     />
                   </div>
                   <div className="form-group">
-                    <label className="form-label" style={{ color: '#FFF' }}>Primary Email</label>
+                    <label className="form-label" style={{ color: 'var(--color-white)' }}>Primary Email</label>
                     <input
                       type="email"
                       className="form-input"
-                      style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                      style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                       value={companyForm.email}
                       onChange={(e) => setCompanyForm({ ...companyForm, email: e.target.value })}
                     />
@@ -433,22 +433,22 @@ export const CMSStudioModal = ({ isOpen, onClose }) => {
                 </div>
 
                 <div className="form-group">
-                  <label className="form-label" style={{ color: '#FFF' }}>Full Office Address</label>
+                  <label className="form-label" style={{ color: 'var(--color-white)' }}>Full Office Address</label>
                   <textarea
                     rows={2}
                     className="form-textarea"
-                    style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                    style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                     value={companyForm.address}
                     onChange={(e) => setCompanyForm({ ...companyForm, address: e.target.value })}
                   />
                 </div>
 
                 <div className="form-group">
-                  <label className="form-label" style={{ color: '#FFF' }}>Grievance Officer Contact Details</label>
+                  <label className="form-label" style={{ color: 'var(--color-white)' }}>Grievance Officer Contact Details</label>
                   <input
                     type="text"
                     className="form-input"
-                    style={{ backgroundColor: '#312119', color: '#FFF', borderColor: 'rgba(255,255,255,0.2)' }}
+                    style={{ backgroundColor: 'var(--color-charcoal)', color: 'var(--color-white)', borderColor: 'rgba(255,255,255,0.2)' }}
                     value={companyForm.grievanceContact}
                     onChange={(e) => setCompanyForm({ ...companyForm, grievanceContact: e.target.value })}
                   />

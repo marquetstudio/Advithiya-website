@@ -121,11 +121,11 @@ export function AppContent() {
           theme="dark"
           toastOptions={{
             style: {
-              fontFamily: "'Poppins', sans-serif",
+              fontFamily: 'var(--font-body)',
               borderRadius: '8px',
-              border: '1px solid rgba(166, 70, 42, 0.3)',
-              backgroundColor: '#312119',
-              color: '#FFFFFF'
+              border: '1px solid rgba(187, 53, 25, 0.3)',
+              backgroundColor: 'var(--color-charcoal)',
+              color: 'var(--color-white)'
             }
           }}
         />

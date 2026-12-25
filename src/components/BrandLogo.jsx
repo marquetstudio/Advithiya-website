@@ -1,35 +1,27 @@
 import React from 'react';
 import { assetPath } from '../utils/assetPath';
 
-export const BrandLogo = ({
-  variant = 'full', // 'full', 'inverted', 'mark-only', 'dark-brown'
-  type = 'horizontal', // 'horizontal', 'vertical'
-  size = 100,
-  className = ''
-}) => {
-  // On dark backgrounds use the same image but with a brightness/invert filter
-  // so the logo is always legible.
-  // Filters removed to preserve original logo colors (orange sun, etc)
-
-  const logoFile = type === 'vertical' ? 'advithiya_logo_white_vertical.png' : 'advithiya_logo_horizontal.png';
-
-  return (
-    <div
-      className={`brand-logo-container ${className}`}
-      style={{ display: 'inline-flex', alignItems: 'center' }}
-    >
-      <img
-        src={assetPath(`images/${logoFile}`)}
-        alt="Advithiya – Crafting Possibilities"
-        style={{
-          height: `${size}px`,
-          width: 'auto',
-          display: 'block',
-          objectFit: 'contain'
-        }}
-      />
-    </div>
-  );
+// Official artwork from the brand kit. Use "reversed" on charcoal only.
+// Minimum widths with the tagline: 220px horizontal, 170px vertical.
+const LOGOS = {
+  horizontal: { ratio: 1383.8 / 262.41, 'full-colour': 'advithiya-horizontal.svg', reversed: 'advithiya-horizontal-reversed.svg' },
+  vertical: { ratio: 650.98 / 462.56, 'full-colour': 'advithiya-vertical.svg', reversed: 'advithiya-vertical-reversed.svg' }
 };
+
+export const BrandLogo = ({
+  variant = 'full-colour', // 'full-colour', 'reversed'
+  type = 'horizontal', // 'horizontal', 'vertical'
+  width = 220,
+  className = ''
+}) => (
+  <img
+    className={`brand-logo ${className}`}
+    src={assetPath(`images/brand/${LOGOS[type][variant]}`)}
+    alt="Advithiya – Crafting Possibilities"
+    width={width}
+    height={Math.round(width / LOGOS[type].ratio)}
+    style={{ display: 'block', flexShrink: 0 }}
+  />
+);
 
 export default BrandLogo;

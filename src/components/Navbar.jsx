@@ -48,13 +48,13 @@ export const Navbar = ({
         left: 0,
         right: 0,
         zIndex: 900,
-        backgroundColor: scrolled ? 'rgba(246, 239, 228, 0.72)' : 'rgba(246, 239, 228, 0.55)',
+        backgroundColor: scrolled ? 'rgba(250, 246, 240, 0.96)' : 'rgba(250, 246, 240, 0.92)',
         backdropFilter: 'blur(20px) saturate(180%)',
         WebkitBackdropFilter: 'blur(20px) saturate(180%)',
-        borderBottom: '1px solid rgba(255, 255, 255, 0.45)',
-        boxShadow: scrolled ? '0 10px 30px rgba(74, 52, 40, 0.08)' : '0 4px 20px rgba(74, 52, 40, 0.03)',
+        borderBottom: '1px solid rgba(32, 33, 34, 0.08)',
+        boxShadow: scrolled ? '0 10px 30px rgba(32, 33, 34, 0.08)' : '0 4px 20px rgba(32, 33, 34, 0.03)',
         transition: 'all 0.35s cubic-bezier(0.23, 1, 0.32, 1)',
-        padding: scrolled ? '0.85rem 0' : '1.25rem 0'
+        padding: '1.5rem 0' /* logo clear space: one wordmark letter height */
       }}
     >
       <div className="container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
@@ -63,7 +63,7 @@ export const Navbar = ({
           onClick={() => handleNavClick('home')} 
           style={{ cursor: 'pointer', display: 'flex', alignItems: 'center' }}
         >
-          <BrandLogo variant="dark-brown" size={45} />
+          <BrandLogo width={220} />
         </div>
 
         {/* Desktop Navigation Links */}
@@ -75,10 +75,10 @@ export const Navbar = ({
               style={{
                 background: 'none',
                 border: 'none',
-                color: activePage === item.id ? '#A6462A' : '#8A7563',
-                fontFamily: "'Poppins', sans-serif",
+                color: activePage === item.id ? 'var(--color-deep-terracotta)' : 'var(--color-graphite)',
+                fontFamily: 'var(--font-body)',
                 fontSize: '0.9rem',
-                fontWeight: activePage === item.id ? '600' : '400',
+                fontWeight: activePage === item.id ? '500' : '400',
                 cursor: 'pointer',
                 padding: '0.4rem 0',
                 position: 'relative',
@@ -94,7 +94,7 @@ export const Navbar = ({
                     left: 0,
                     right: 0,
                     height: '2px',
-                    backgroundColor: '#A6462A',
+                    backgroundColor: 'var(--color-deep-terracotta)',
                     borderRadius: '2px'
                   }} 
                 />
@@ -122,7 +122,7 @@ export const Navbar = ({
             style={{
               background: 'none',
               border: 'none',
-              color: '#4A3428',
+              color: 'var(--color-charcoal)',
               cursor: 'pointer',
               padding: '0.5rem',
               display: 'none'
@@ -143,11 +143,11 @@ export const Navbar = ({
             top: '100%',
             left: 0,
             right: 0,
-            backgroundColor: 'rgba(246, 239, 228, 0.92)',
+            backgroundColor: 'rgba(250, 246, 240, 0.98)',
             backdropFilter: 'blur(16px)',
             WebkitBackdropFilter: 'blur(16px)',
-            borderBottom: '1px solid rgba(74, 52, 40, 0.1)',
-            boxShadow: '0 12px 30px rgba(74, 52, 40, 0.08)',
+            borderBottom: '1px solid rgba(32, 33, 34, 0.1)',
+            boxShadow: '0 12px 30px rgba(32, 33, 34, 0.08)',
             padding: '2rem 1.5rem',
             display: 'flex',
             flexDirection: 'column',
@@ -162,8 +162,9 @@ export const Navbar = ({
               style={{
                 background: 'none',
                 border: 'none',
-                color: activePage === item.id ? '#A6462A' : '#8A7563',
-                fontFamily: "'Josefin Sans', sans-serif",
+                color: activePage === item.id ? 'var(--color-deep-terracotta)' : 'var(--color-graphite)',
+                fontFamily: 'var(--font-heading)',
+                fontWeight: 600,
                 fontSize: '1.25rem',
                 textAlign: 'left',
                 padding: '0.5rem 0',
@@ -177,7 +178,7 @@ export const Navbar = ({
       )}
 
       <style>{`
-        @media (max-width: 992px) {
+        @media (max-width: 1220px) {
           .desktop-nav {
             display: none !important;
           }
