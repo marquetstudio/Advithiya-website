@@ -10,10 +10,10 @@ export const initialData = {
     subtagline: "Creating thoughtfully designed residential and commercial communities in Bangalore.",
     phone: "+91 9886036366",
     phoneDisplay: "+91 98860 36366",
-    email: "admin@advithiya.co",
+    email: "admin@advithiya.co.in",
     address: "RC Heights, No. 5, 3rd Floor, 4th Cross, New BEL Road, RMV 2nd Stage, Bangalore - 560094",
     reraReg: "PRM/KA/RERA/1251/309/AG/190212/001205",
-    grievanceContact: "Customer Support | Reach out to admin@advithiya.co"
+    grievanceContact: "Customer Support | Reach out to admin@advithiya.co.in"
   },
   projects: [
     {
